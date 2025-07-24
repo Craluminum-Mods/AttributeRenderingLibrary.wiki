@@ -17,6 +17,9 @@ Example:
 "textures": {
     "type-generic_piece": {
         "schematic": { "base": "tabletopgames:item/schematic-blackknight" }
+    },
+    "type-advanced_piece": {
+        "schematic": { "base": "tabletopgames:item/schematic-somethingelse" }
     }
 }
 ```
@@ -26,7 +29,8 @@ Example:
 Example:
 ```json
 "shape": {
-    "type-generic_piece": { "base": "game:item/utility/schematic-glider" }
+    "type-generic_piece": { "base": "game:item/utility/schematic-glider" },
+    "type-advanced_piece": { "base": "game:item/utility/schematic-somethingelse" }
 }
 ```
 
@@ -37,10 +41,12 @@ It is recommended to use `"<br>"` or `\n` in description to add linebreak.
 Example:
 ```json
 "name": {
-    "type-generic_piece": ["tabletopgames:item-schematic-{type}"]
+    "type-generic_piece": ["tabletopgames:item-schematic-{type}"],
+    "type-advanced_piece": ["tabletopgames:item-schematic-{type}", "somethingelse"]
 },
 "description": {
-    "type-generic_piece": ["tabletopgames:itemdesc-schematic-{type}"]
+    "type-generic_piece": ["tabletopgames:itemdesc-schematic-{type}"],
+    "type-advanced_piece": ["tabletopgames:itemdesc-schematic-{type}", "<br>", "somethingelse"]
 }
 ```
 

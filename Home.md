@@ -1,1 +1,1 @@
-Modding
+[Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)

@@ -6,7 +6,9 @@
 
 3. Regex and wildcards are supported
 
-# Item
+# Item / CollectibleBehavior
+
+Note that for CollectibleBehavior everything is defined in behavior properties
 
 ## Textures
 
@@ -14,7 +16,11 @@
 ## Shapes
 
 
+## Name
 
-# CollectibleBehavior
 
-Same as [Item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding#Item), but everything is defined in behavior properties
+
+
+## Description
+
+Same as for name, but it is recommended to also use `"<br>"` or `\n`

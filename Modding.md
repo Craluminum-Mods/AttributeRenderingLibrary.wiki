@@ -8,5 +8,8 @@ It is used to define texture/shape/name etc. based on few existing attributes, e
 
 ## Shapes
 
+
+
 # CollectibleBehavior
 
+Same as [Item](Item), but everything is defined in behavior properties

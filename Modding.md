@@ -1,0 +1,12 @@
+`::` acts as `&&` (AND operator).
+It is used to define texture/shape/name etc. based on few existing attributes, e.g. `stone-*::wood-*` would match `stone-andesite::wood-oak` and use its value.
+
+# Item
+
+## Textures
+
+
+## Shapes
+
+# CollectibleBehavior
+

@@ -12,4 +12,4 @@ It is used to define texture/shape/name etc. based on few existing attributes, e
 
 # CollectibleBehavior
 
-Same as [Item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding), but everything is defined in behavior properties
+Same as [Item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding#Item), but everything is defined in behavior properties

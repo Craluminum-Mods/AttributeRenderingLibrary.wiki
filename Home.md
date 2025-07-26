@@ -1,1 +1,3 @@
 [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)
+
+[Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)

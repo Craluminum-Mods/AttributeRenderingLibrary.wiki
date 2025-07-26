@@ -1,10 +1,4 @@
-# Notice
-
-1. `{type}` can be used as freely as if you would use it with VariantGroups.
-
-2. `::` acts as `&&` (AND operator). It is used to define texture/shape/name etc. based on few existing attributes, e.g. `stone-*::wood-*` would match attributes that have both `stone-andesite` and `wood-oak` and use its value.
-
-3. Regex and wildcards are supported
+# [Read this first](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 # Item / CollectibleBehavior
 

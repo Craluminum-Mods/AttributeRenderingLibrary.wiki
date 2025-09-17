@@ -69,7 +69,7 @@ Example:
     {
         "ingredientPattern": "PPP",
         "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood", "quantity": 4 },
+            "P": { "type": "item", "code": "game:plank-*", "name": "wood" },
         },
         "width": 3,
         "height": 1,
@@ -87,9 +87,9 @@ Example:
     {
         "ingredientPattern": "PSM",
         "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood", "quantity": 4 },
-            "S": { "type": "item", "code": "game:stone-*", "name": "stone", "quantity": 4 },
-            "M": { "type": "item", "code": "game:ingot-*", "name": "metal", "quantity": 4 },
+            "P": { "type": "item", "code": "game:plank-*", "name": "wood" },
+            "S": { "type": "item", "code": "game:stone-*", "name": "stone" },
+            "M": { "type": "item", "code": "game:ingot-*", "name": "metal" },
         },
         "width": 3,
         "height": 1,

@@ -43,7 +43,11 @@ Add `creativeInventoryStacks: [ ]` and do the following:
         "tabs": ["general", "decorative"],
         "stacks": [
             // in this case, we add our block with all possible wood types, but we can make our block have more types, for example:
-            // "types": { "wood": "birch", "stone": "granite", "metal": "iron" }
+            // "types": {
+            //    "wood": "birch",
+            //    "stone": "granite",
+            //    "metal": "iron"
+            // }
 
             { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "birch" } } },
             { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "oak" } } },

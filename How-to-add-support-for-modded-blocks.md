@@ -1,7 +1,7 @@
 ## Code part
 > If your mod is purely content, skip to JSON part below.
 
-`BlockEntity` class shouldn't override `OnTesselation` at all or at least [should do it the same way as BlockEntityDisplay does](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEContainerDisplay.cs#L311-L324), which means, it should always call the following method:
+`BlockEntity` class shouldn't override `OnTesselation` at all, or at least [should do it the same way as BlockEntityDisplay does](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEContainerDisplay.cs#L311-L324), which means, it should always call the following method:
 ```cs
 return base.OnTesselation(mesher, tessThreadTesselator);
 ```

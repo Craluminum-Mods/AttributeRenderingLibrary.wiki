@@ -4,4 +4,4 @@
 
 [Classes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Classes)
 
-[How to add support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How_to_add_support_for_modded_blocks)
+[How to add support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How-to-add-support-for-modded-blocks)

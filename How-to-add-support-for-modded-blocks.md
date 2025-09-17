@@ -61,3 +61,50 @@ Add `creativeInventoryStacks: [ ]` and do the following:
     }
 ]
 ```
+
+### how to add recipe for your block
+Example:
+```jsonc
+[
+    {
+        "ingredientPattern": "PPP",
+        "ingredients": {
+            "P": { "type": "item", "code": "game:plank-*", "name": "wood", "quantity": 4 },
+        },
+        "width": 3,
+        "height": 1,
+        "output": {
+            "type": "block",
+            "code": "myblock", 
+            "attributes": {
+                // the important part is to include attributes with desired types
+                "types": {
+                    "wood": "{wood}"
+                }
+            } 
+        }
+    },
+    {
+        "ingredientPattern": "PSM",
+        "ingredients": {
+            "P": { "type": "item", "code": "game:plank-*", "name": "wood", "quantity": 4 },
+            "S": { "type": "item", "code": "game:stone-*", "name": "stone", "quantity": 4 },
+            "M": { "type": "item", "code": "game:ingot-*", "name": "metal", "quantity": 4 },
+        },
+        "width": 3,
+        "height": 1,
+        "output": {
+            "type": "block",
+            "code": "myblock", 
+            "attributes": {
+                // the important part is to include attributes with desired types
+                "types": {
+                    "wood": "{wood}",
+                    "metal": "{metal}",
+                    "stone": "{stone}"
+                }
+            } 
+        }
+    }
+]
+```

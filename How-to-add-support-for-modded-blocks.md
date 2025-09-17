@@ -1,6 +1,6 @@
 ## Code part
 ```
-If your mod is purely content, skip this to JSON part below.
+If your mod is purely content, skip to JSON part below.
 ```
 Your `BlockEntity` class shouldn't override `OnTesselation` at all or at least [should do it the same way as BlockEntityDisplay does](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEContainerDisplay.cs#L311-L324), which is, always call the following method:
 ```cs

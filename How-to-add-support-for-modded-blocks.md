@@ -9,7 +9,14 @@ return base.OnTesselation(mesher, tessThreadTesselator);
 For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
 
 ## JSON part
-In `behaviors: [ ]`, the following behavior should be added:
+
+In `entityBehaviors: [ ]` (add one if there is none), add the following behavior:
+```jsonc
+// it is very important to add this behavior, even if no properties needed
+{ "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+```
+
+In `behaviors: [ ]` (add one if there is none), add the following behavior:
 ```jsonc
 {
     "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
@@ -24,4 +31,28 @@ In `behaviors: [ ]`, the following behavior should be added:
 ```
 All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
 
-
+Add `creativeInventoryStacks: [ ]` and do the following:
+```jsonc
+// adds our block to creative inventory and handbook
+"creativeInventoryStacks":  [
+    {
+        // default creative tabs
+        "tabs": ["general", "decorative"],
+        "stacks": [
+            // in this case, we add our block with all possible wood types
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "birch" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "oak" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "maple" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "pine" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "acacia" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "kapok" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "baldcypress" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "larch" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "redwood" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "ebony" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "walnut" } } },
+            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "purpleheart" } } }
+        ]
+    }
+]
+```

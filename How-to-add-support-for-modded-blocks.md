@@ -9,3 +9,23 @@ return base.OnTesselation(mesher, tessThreadTesselator);
 For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
 
 ## JSON part
+In `behaviors: [ ]`, the following behavior should be added:
+```json
+        {
+            "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
+            "properties": {
+                "name": {
+                    "*": ["heraldry:block-heraldryworkbench-{side}", " (", "material-{wood}", ")"]
+                },
+                "textures": {
+                    "wood-*": {
+                        "oak": { "base": "game:block/wood/debarked/{wood}" },
+                        "oak1": { "base": "game:block/wood/planks/{wood}1" }
+                    },
+                    "*": {
+                        "oak": { "base": "game:block/wood/debarked/oak" },
+                        "oak1": { "base": "game:block/wood/planks/oak1" }
+                    }
+                }
+            }
+```

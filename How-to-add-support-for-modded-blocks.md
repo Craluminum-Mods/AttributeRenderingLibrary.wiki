@@ -10,22 +10,18 @@ For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, 
 
 ## JSON part
 In `behaviors: [ ]`, the following behavior should be added:
-```json
-        {
-            "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
-            "properties": {
-                "name": {
-                    "*": ["heraldry:block-heraldryworkbench-{side}", " (", "material-{wood}", ")"]
-                },
-                "textures": {
-                    "wood-*": {
-                        "oak": { "base": "game:block/wood/debarked/{wood}" },
-                        "oak1": { "base": "game:block/wood/planks/{wood}1" }
-                    },
-                    "*": {
-                        "oak": { "base": "game:block/wood/debarked/oak" },
-                        "oak1": { "base": "game:block/wood/planks/oak1" }
-                    }
-                }
+```jsonc
+{
+    "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
+    "properties": {
+        "textures": {
+            "wood-*": {
+                "wood": { "base": "game:block/wood/debarked/{wood}" }
             }
+        }
+    }
+}
 ```
+All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
+
+

@@ -76,8 +76,8 @@ Example:
         "output": {
             "type": "block",
             "code": "myblock", 
+            // the important part is to include attributes with desired types
             "attributes": {
-                // the important part is to include attributes with desired types
                 "types": {
                     "wood": "{wood}"
                 }
@@ -96,8 +96,8 @@ Example:
         "output": {
             "type": "block",
             "code": "myblock", 
+            // the important part is to include attributes with desired types
             "attributes": {
-                // the important part is to include attributes with desired types
                 "types": {
                     "wood": "{wood}",
                     "metal": "{metal}",

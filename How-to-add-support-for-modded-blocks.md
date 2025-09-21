@@ -34,7 +34,7 @@ In `behaviors: [ ]` (add one if there is none), add the following behavior:
 All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
 
 ### creativeInventoryStacks
-Add `creativeInventoryStacks: [ ]` and do the following:
+Add `creativeInventoryStacks: [ ]` and do the following (just an example):
 ```jsonc
 // adds our block to creative inventory and handbook
 "creativeInventoryStacks":  [

@@ -16,20 +16,7 @@ Set the following class:
 
 ### attributes
 
-In `attributes: { }` (add one if there is none), add the following attributes (just an example):
-
-```jsonc
-"attributes": {
-    "shape": {
-        "*": { "base": "mymod:item/itemmodel" }
-    },
-    "textures": {
-        "wood-*": {
-            "wood": { "base": "game:block/wood/debarked/{wood}" }
-        }
-    },
-}
-```
+Read [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties)
 
 ### creativeInventoryStacks
 

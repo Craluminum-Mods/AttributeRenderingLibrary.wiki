@@ -10,7 +10,7 @@ All possible attributes that can be used in the JSON part are described on the [
 
 Set the following class:
 
-```jsonc
+```json
 "class": "AttributeRenderingLibrary.ItemShapeTexturesFromAttributes"
 ```
 

@@ -3,6 +3,14 @@ Here are listed all implemented attributes that can be used for items with `Item
 
 Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any attributes.
 
+Attributes are used like this:
+```json
+"attributes": {
+  "attribute1": { },
+  "attribute2": [ ],
+}
+```
+
 ## name
 
 Name uses arrays. Usage example:

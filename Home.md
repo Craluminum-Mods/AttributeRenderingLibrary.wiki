@@ -1,6 +1,12 @@
-[Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
+### Important
 
-[Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How-to-add-support-for-modded-blocks)
+* [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
+
+### Tutorials
+#### Items
+* [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items)
+#### Blocks
+* [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How-to-add-support-for-modded-blocks)
 
 ----
 

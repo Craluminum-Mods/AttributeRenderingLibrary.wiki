@@ -10,6 +10,8 @@ For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, 
 
 ## JSON part
 
+All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
+
 ### entityBehaviors
 In `entityBehaviors: [ ]` (add one if there is none), add the following behavior:
 ```jsonc
@@ -31,7 +33,6 @@ In `behaviors: [ ]` (add one if there is none), add the following behavior:
     }
 }
 ```
-All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
 
 ### creativeInventoryStacks
 Add `creativeInventoryStacks: [ ]` and do the following (just an example):

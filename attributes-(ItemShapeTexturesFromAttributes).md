@@ -1,6 +1,6 @@
 # attributes
 
-Attributes thst work only for `ItemShapeTexturesFromAttributes` class.
+Attributes that work only for `ItemShapeTexturesFromAttributes` class.
 
 Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any properties.
 

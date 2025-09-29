@@ -4,6 +4,8 @@ No code needed
 
 ## JSON part
 
+All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
+
 ### class
 
 Set the following class:
@@ -11,8 +13,6 @@ Set the following class:
 ```jsonc
 "class": "AttributeRenderingLibrary.ItemShapeTexturesFromAttributes"
 ```
-
-All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
 
 ### attributes
 

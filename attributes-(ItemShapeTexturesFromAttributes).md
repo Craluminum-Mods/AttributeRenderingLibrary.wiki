@@ -1,7 +1,8 @@
-# attributes
 Here are listed all implemented attributes that can be used for items with `ItemShapeTexturesFromAttributes` class.
 
 Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any attributes.
+
+# attributes
 
 Attributes are used like this:
 ```json

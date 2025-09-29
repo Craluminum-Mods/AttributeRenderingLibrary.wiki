@@ -4,7 +4,7 @@ No code needed
 
 ## JSON part
 
-All possible properties that can be used in the JSON part are described on the [Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding) page.
+All possible attributes that can be used in the JSON part are described on the [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties) page.
 
 ### class
 

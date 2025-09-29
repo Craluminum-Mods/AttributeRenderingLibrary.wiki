@@ -4,7 +4,7 @@
 
 ### Tutorials
 #### Items
-* [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items)
+* [Adding support for modded items using Item class](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-Item-class)
 #### Blocks
 * [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How-to-add-support-for-modded-blocks)
 

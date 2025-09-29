@@ -12,6 +12,8 @@ Attributes are used like this:
 }
 ```
 
+Everything listed below can only be used in attributes.
+
 ## name
 
 Name uses arrays. Usage example:

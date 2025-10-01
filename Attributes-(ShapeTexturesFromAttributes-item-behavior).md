@@ -6,13 +6,12 @@ Make sure to read about [Attribute‐based Matching](https://github.com/Cralumin
 
 Properties are used like this:
 
-```json
+```jsonc
 "behaviors": [
     {
         "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes",
         "properties": {
-            "property": "value",
-            "property2": "value2"
+            // add properties here
         }
     }
 ]

@@ -4,11 +4,10 @@ Make sure to read about [Attribute‐based Matching](https://github.com/Cralumin
 
 # attributes
 
-Attributes are used like this:
-```json
+Example of attributes usage:
+```jsonc
 "attributes": {
-  "attribute1": { },
-  "attribute2": [ ],
+ // add attributes here
 }
 ```
 

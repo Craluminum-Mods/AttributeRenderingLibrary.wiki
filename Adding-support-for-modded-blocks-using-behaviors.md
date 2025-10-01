@@ -37,13 +37,7 @@ In `behaviors: [ ]` (add one if there is none), add the following behavior:
 ```jsonc
 {
     "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
-    "properties": {
-        "textures": {
-            "wood-*": {
-                "wood": { "base": "game:block/wood/debarked/{wood}" }
-            }
-        }
-    }
+    "properties": {}
 }
 ```
 

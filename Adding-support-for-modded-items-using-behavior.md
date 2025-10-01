@@ -6,7 +6,7 @@ No code needed
 
 ### behaviors
 
-Read [Attributes and behavior properties](<https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(ShapeTexturesFromAttributes-item-behavior)>)
+All possible properties that can be used in the JSON part are described on the [Attributes (ShapeTexturesFromAttributes)](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(ShapeTexturesFromAttributes-item-behavior)) page.
 
 In `behaviors: [ ]` (add one if there is none), add the following behavior:
 

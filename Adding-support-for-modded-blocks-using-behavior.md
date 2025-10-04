@@ -17,6 +17,12 @@ For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, 
 
 All possible properties that can be used in the JSON part are described on the [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties) page.
 
+If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
+- `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
+- `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
+- `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
+
+
 ### class
 
 If your block has no class, set the following class:

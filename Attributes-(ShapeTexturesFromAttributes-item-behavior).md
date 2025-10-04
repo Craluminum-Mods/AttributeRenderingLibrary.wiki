@@ -23,10 +23,10 @@ Everything listed below can only be used in properties.
 
 Name uses arrays. Usage example:
 
-```json
+```jsonc
 "name": {
-    "key-value": [ "name", "with", " (", "something", ")" ],
-    "key2-value2": [ "made", "from", " (",, ["Metal: {0}", "{metal}" ], ")" ],
+    "key-value": [ "name", "with", " (", "something", ")" ], // output: "name with (something)"
+    "key2-value2": [ "made", "from", " (",, ["Metal: {0}", "{metal}" ], ")" ], // output: "made from (Metal: copper)"
 }
 ```
 

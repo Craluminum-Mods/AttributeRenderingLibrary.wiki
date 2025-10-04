@@ -9,7 +9,9 @@
 * [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-behavior) (using behavior)
 * [Adding backpack behavior for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-backpack-behavior-for-modded-items) (using behavior)
 #### Blocks
-* [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behaviors) (using behaviors)
+* [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior)
+#### Other
+* [Adding custom transform for items and blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-custom-transform-for-items-and-blocks) (using behavior)
 
 <!--[Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)-->
 <!--[Classes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Classes)-->

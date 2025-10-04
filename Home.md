@@ -10,10 +10,5 @@
 #### Blocks
 * [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behaviors) (using behaviors)
 
-----
-
-WIP:
-
-[Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)
-
-[Classes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Classes)
+<!--[Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)-->
+<!--[Classes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Classes)-->

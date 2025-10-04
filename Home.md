@@ -1,17 +1,14 @@
-### Important
+# Important
 
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 * [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties)
 
-### Tutorials
-#### Items
+# Tutorials
+## Items
 * [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-Item-class) (using Item class)
 * [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-behavior) (using behavior)
 * [Adding backpack behavior for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-backpack-behavior-for-modded-items) (using behavior)
-#### Blocks
+## Blocks
 * [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior)
-#### Other
+## Other
 * [Adding custom transform for items and blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-custom-transform-for-items-and-blocks) (using behavior)
-
-<!--[Modding](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Modding)-->
-<!--[Classes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Classes)-->

@@ -42,7 +42,7 @@ Only used for blocks stored inside a container with visual inventory, such as gr
 
 ## shape
 
-Used to define block shape. Example:
+Same usage as for normal shape. Example:
 
 ```json
 "shape": {

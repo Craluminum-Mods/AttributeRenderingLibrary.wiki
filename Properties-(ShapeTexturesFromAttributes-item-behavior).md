@@ -1,6 +1,6 @@
 Here are listed all implemented properties that can be used for items with `ShapeTexturesFromAttributes` item behavior.
 
-Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any attributes.
+Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any properties.
 
 # properties
 

@@ -14,7 +14,7 @@ Set the following class:
 
 ### attributes
 
-All possible attributes that can be used in the JSON part are described on the [Attributes (ItemShapeTexturesFromAttributes)](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(ItemShapeTexturesFromAttributes)) page.
+All possible attributes that can be used in the JSON part are described on the [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties) page.
 
 ### creativeInventoryStacks
 

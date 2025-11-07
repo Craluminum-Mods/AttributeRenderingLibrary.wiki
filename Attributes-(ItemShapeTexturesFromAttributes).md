@@ -114,3 +114,15 @@ Usage example:
     "key2-value2": ["showshoeR", "showshoeL"]
 }
 ```
+
+
+### storageFlags
+### durability
+### attackPower
+### attackRange
+### heldLeftReadyAnimation
+### heldRightReadyAnimation
+### heldLeftTpIdleAnimation
+### heldRightTpIdleAnimation
+### heldTpUseAnimation
+### heldTpHitAnimation

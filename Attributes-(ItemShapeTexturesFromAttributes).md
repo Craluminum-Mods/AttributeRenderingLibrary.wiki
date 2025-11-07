@@ -116,13 +116,13 @@ Usage example:
 ```
 
 
-### storageFlags
-### durability
-### attackPower
-### attackRange
-### heldLeftReadyAnimation
-### heldRightReadyAnimation
-### heldLeftTpIdleAnimation
-### heldRightTpIdleAnimation
-### heldTpUseAnimation
-### heldTpHitAnimation
+## storageFlags
+## durability
+## attackPower
+## attackRange
+## heldLeftReadyAnimation
+## heldRightReadyAnimation
+## heldLeftTpIdleAnimation
+## heldRightTpIdleAnimation
+## heldTpUseAnimation
+## heldTpHitAnimation

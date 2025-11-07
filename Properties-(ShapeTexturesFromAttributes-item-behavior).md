@@ -42,7 +42,7 @@ Only used for items stored inside a container with visual inventory, such as gro
 
 ## shape
 
-Used to define custom item shape. Example:
+Same usage as for normal shape. Example:
 
 ```json
 "shape": {

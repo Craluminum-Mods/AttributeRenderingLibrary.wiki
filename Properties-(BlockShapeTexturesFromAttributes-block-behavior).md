@@ -53,6 +53,13 @@ Same usage as for normal shape. Example:
 ## shapeInventory
 
 Used to define held block shape (when in GUI, in hand or dropped).
+
+Inventory shape is used in following order if shape doesn't exist:
+* shapeInventory (by attributes)
+* shape (by attributes)
+* shapeInventory
+* shape 
+
 Same usage as for normal shape. Example:
 
 ```json

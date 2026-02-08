@@ -48,7 +48,11 @@ In `behaviors: [ ]` (add one if there is none), add the following behavior:
 ```
 
 ### creativeInventoryStacks
-Add `creativeInventoryStacks: [ ]` and do the following (just an example):
+
+You have two variants for this:
+- use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
+- add `creativeInventoryStacks: [ ]` and do the following (just an example):
+
 ```jsonc
 // adds our block to creative inventory and handbook
 "creativeInventoryStacks":  [

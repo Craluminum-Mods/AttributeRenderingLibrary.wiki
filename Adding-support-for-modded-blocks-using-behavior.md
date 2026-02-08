@@ -49,7 +49,7 @@ In `behaviors: [ ]` (add one if there is none), add the following behavior:
 
 ### creativeInventoryStacks
 
-You have two variants for this:
+You have two ways to add your items to creative inventory and handbook:
 - use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
 - add `creativeInventoryStacks: [ ]` and do the following (just an example):
 

@@ -7,7 +7,7 @@ To reference the library in the code mod, add the following to your csproj file 
 </ItemGroup>
 ```
 <html><body>
-<!--StartFragment-->
+<!--StartFragment--><p>&nbsp;</p>
 
   | VariantGroups | Library
 -- | -- | --

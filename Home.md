@@ -6,9 +6,17 @@ To reference the library in the code mod, add the following to your csproj file 
     <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="2.8.0" PrivateAssets="all" />
 </ItemGroup>
 ```
+<html><body>
+<!--StartFragment-->
 
-***
+  | VariantGroups | Library
+-- | -- | --
+Load time (in seconds) | 5340.6 seconds | 1 ms
+Object initialization | All at once | On demand
 
+<!--EndFragment-->
+</body>
+</html>
 
 # Important
 

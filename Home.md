@@ -6,8 +6,8 @@ To reference the library in the code mod, add the following to your csproj file 
     <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="2.8.0" PrivateAssets="all" />
 </ItemGroup>
 ```
-
-The approximate performance for: 34,012,224</span> ids / 18^6 variants</span>:
+***
+The approximate performance for: 34,012,224</span> ids / 18^6 variants:
 <html><body>
 
 <!--StartFragment-->
@@ -20,6 +20,8 @@ Object initialization | All at once | On demand
 <!--EndFragment-->
 </body>
 </html>
+
+***
 
 # Important
 

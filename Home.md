@@ -1,3 +1,15 @@
+[NuGet](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
+
+To reference the library in the code mod, add the following to your csproj file (use higher version if you need more features):
+```xml
+<ItemGroup>
+    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="2.8.0" PrivateAssets="all" />
+</ItemGroup>
+```
+
+***
+
+
 # Important
 
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)

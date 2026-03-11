@@ -22,4 +22,4 @@ To reference the library in the code mod, add the following to your csproj file 
 * [Attribute-based block](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior) - **Recommended**
 ## Other
 * [Custom transform by attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-custom-transform-for-items-and-blocks)
-* [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior)) (using behavior)
+* [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))

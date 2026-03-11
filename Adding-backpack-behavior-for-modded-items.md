@@ -1,51 +1,52 @@
-## Code part
+> Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-No code needed
+Allows you to make custom bag/backpack that can store items.
 
-## JSON part
+## JSON
 
-### behaviors
+Add the following behavior:
 
-In `behaviors: [ ]` (add one if there is none), add the following behavior:
-
-```jsonc
-{
-    "name": "AttributeRenderingLibrary.HeldBagTyped",
-    "properties": {}
-}
+```json
+"behaviors": [
+    {
+        "name": "AttributeRenderingLibrary.HeldBagTyped",
+        "properties": {}
+    }
+]
 ```
 
-Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any properties.
+<details>
+<summary>quantitySlots</summary>
 
-#### quantitySlots
-
-Usage example:
-
+Slot count
 ```json
 "quantitySlots": {
     "key-value": 2,
     "key2-value2": 4
 }
 ```
+</details>
 
-#### slotBgColor
+<details>
+<summary>slotBgColor</summary>
 
-Usage example:
-
+Background color for slots
 ```json
 "slotBgColor": {
     "key-value": "#99FFFF",
     "key2-value2": "#FF88CC"
 }
 ```
+</details>
 
-#### storageFlags
+<details>
+<summary>storageFlags</summary>
 
-Usage example:
-
+Determines which items can be put into a bag
 ```json
 "storageFlags": {
     "key-value": 128,
     "key2-value2": 513
 }
 ```
+</details>

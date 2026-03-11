@@ -15,6 +15,8 @@ Add the following behavior:
 ]
 ```
 
+> NOTE: Everything listed below can only be used in properties
+
 <details>
 <summary>quantitySlots</summary>
 

@@ -17,7 +17,7 @@ To reference the library in the code mod, add the following to your csproj file 
 ## Items
 * [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-Item-class) (using Item class) - **Optional**
 * [Adding support for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-behavior) (using behavior) - **Recommended**
-* [Adding backpack behavior for modded items](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-backpack-behavior-for-modded-items) (using behavior)
+* [Backpack](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-backpack-behavior-for-modded-items)
 ## Blocks
 * [Adding support for modded blocks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior) - **Recommended**
 ## Other

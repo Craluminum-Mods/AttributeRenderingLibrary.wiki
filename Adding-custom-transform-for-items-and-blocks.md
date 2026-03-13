@@ -6,11 +6,13 @@ Allows you to set custom transform for attribute-typed item/block.
 
 Add the following behavior:
 
-```json
+```jsonc
 "behaviors": [
     {
         "name": "AttributeRenderingLibrary.ContainedTransform",
-        "properties": {}
+        "properties": {
+            // add properties here
+        }
     }
 ]
 ```

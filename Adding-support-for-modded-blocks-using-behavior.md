@@ -44,13 +44,16 @@ Add the following block entity behavior:
 ```
 
 ### behaviors
+
 Add the following behavior:
 
-```json
+```jsonc
 "behaviors": [
     {
         "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
-        "properties": {}
+        "properties": {
+            // add properties here
+        }
     }
 ]
 ```

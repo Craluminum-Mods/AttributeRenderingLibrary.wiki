@@ -6,11 +6,13 @@ All possible properties/attributes that can be used in the JSON part can be foun
 
 Add the following behavior:
 
-```json
+```jsonc
 "behaviors": [
     {
         "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes",
-        "properties": {}
+        "properties": {
+            // add properties here
+        }
     }
 ]
 ```

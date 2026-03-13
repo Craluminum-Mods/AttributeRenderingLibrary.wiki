@@ -1,10 +1,8 @@
-Here are listed all the attributes that can be used for blocks and items with the `GenerateCreativeStacks` collectible behavior.
+> Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-Make sure to read about [Attribute-based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any attributes.
+Here are listed all the properties that can be used for blocks and items with the `GenerateCreativeStacks` collectible behavior.
 
-# properties
-
-Properties are used like this:
+Add the following behavior:
 
 ```jsonc
 "behaviors": [
@@ -17,7 +15,9 @@ Properties are used like this:
 ]
 ```
 
-Everything listed below can only be used in properties.
+# properties
+
+> NOTE: Everything listed below can only be used in properties.
 
 ## variantgroups
 This property is equivalent to the base game's [VariantGroups](https://apidocs.vintagestory.at/json-docs/jsondocs/Vintagestory.ServerMods.NoObf.RegistryObjectType.html#Vintagestory_ServerMods_NoObf_RegistryObjectType_VariantGroups), which defines all groups from which the itemstacks in the creative inventory will be created. The main difference is that unlike the base game, which creates unique items, these variant groups will show up in the attributes instead.

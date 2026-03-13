@@ -6,11 +6,13 @@ Allows you to make custom bag/backpack that can store items.
 
 Add the following behavior:
 
-```json
+```jsonc
 "behaviors": [
     {
         "name": "AttributeRenderingLibrary.HeldBagTyped",
-        "properties": {}
+        "properties": {
+            // add properties here
+        }
     }
 ]
 ```

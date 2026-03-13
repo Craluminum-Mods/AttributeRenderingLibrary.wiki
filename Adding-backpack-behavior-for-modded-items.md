@@ -2,7 +2,7 @@
 
 Allows you to make custom bag/backpack that can store items.
 
-## JSON
+## JSON part
 
 Add the following behavior:
 

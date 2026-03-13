@@ -2,7 +2,7 @@
 
 ## JSON part
 
-All possible attributes that can be used in the JSON part are described [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
+All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 ### class
 

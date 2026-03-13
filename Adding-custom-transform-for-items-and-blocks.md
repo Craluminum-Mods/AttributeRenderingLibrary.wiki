@@ -1,32 +1,33 @@
-## Code part
+> Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-No code needed
+Allows you to set custom transform for attribute-typed item.
 
 ## JSON part
 
-### behaviors
+Add the following behavior:
 
-In `behaviors: [ ]` (add one if there is none), add the following behavior:
-
-```jsonc
-{
-    "name": "AttributeRenderingLibrary.ContainedTransform",
-    "properties": {}
-}
+```json
+"behaviors": [
+    {
+        "name": "AttributeRenderingLibrary.ContainedTransform",
+        "properties": {}
+    }
+]
 ```
 
-Make sure to read about [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) before using any properties.
+> NOTE: Everything listed below can only be used in properties
 
-#### transforms
+<details>
+<summary>transforms</summary>
 
 Supported transforms:
 
--   GuiTransform
--   TpHandTransform
--   TpOffHandTransform
--   GroundTransform
+- GuiTransform
+- TpHandTransform
+- TpOffHandTransform
+- GroundTransform
 
-Usage example:
+Example:
 
 ```json
 "transforms": {
@@ -48,22 +49,24 @@ Usage example:
     }
 }
 ```
+</details>
 
-#### extraTransforms
+<details>
+<summary>extraTransforms</summary>
 
-Any transforms (except transforms mentioned above) are supported, some of those include:
+Supported transforms include all vanilla and modded transforms except transforms mentioned above.
 
--   onShelfTransform
--   onDisplayTransform
--   groundStorageTransform
--   onTongTransform
--   onscrollrackTransform
--   inTrapTransform
--   inMouthTransform
+Some of those include (the list is not exhaustive):
 
-The list is not exhaustive, since modded transforms are also supported.
+- onShelfTransform
+- onDisplayTransform
+- groundStorageTransform
+- onTongTransform
+- onscrollrackTransform
+- inTrapTransform
+- inMouthTransform
 
-Usage example:
+Example:
 
 ```json
 "extraTransforms": {
@@ -81,3 +84,4 @@ Usage example:
     }
 }
 ```
+</details>

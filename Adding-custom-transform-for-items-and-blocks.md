@@ -1,6 +1,6 @@
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-Allows you to set custom transform for attribute-typed item.
+Allows you to set custom transform for attribute-typed item/block.
 
 ## JSON part
 

@@ -21,6 +21,8 @@ Add the following behavior:
 <summary>quantitySlots</summary>
 
 Slot count
+
+Example:
 ```json
 "quantitySlots": {
     "key-value": 2,
@@ -32,6 +34,8 @@ Slot count
 <summary>slotBgColor</summary>
 
 Background color for slots
+
+Example:
 ```json
 "slotBgColor": {
     "key-value": "#99FFFF",
@@ -43,6 +47,8 @@ Background color for slots
 <summary>storageFlags</summary>
 
 Determines which items can be put into a bag
+
+Example:
 ```json
 "storageFlags": {
     "key-value": 128,
@@ -54,6 +60,8 @@ Determines which items can be put into a bag
 <summary>tags</summary>
 
 Determines with which tags items can be put into a bag
+
+Example:
 ```json
 "tags": {
     "key-value": ["tag1","tag2","tag3"],

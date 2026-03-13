@@ -1,4 +1,4 @@
-There are two ways to add attribute-typed items to creative inventory and handbook:
+There are two ways to add attribute-typed items/blocks to creative inventory and handbook:
 - [GenerateCreativeStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior) behavior
 - or use example below
 

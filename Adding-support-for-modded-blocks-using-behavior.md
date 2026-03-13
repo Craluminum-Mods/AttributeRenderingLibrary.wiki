@@ -24,8 +24,6 @@ All possible properties/attributes that can be used in the JSON part can be foun
 > - `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
 > - `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
 
-### class
-
 Set the following class if you need custom hitboxes and proper rendering of decal mesh:
 
 ```json
@@ -58,49 +56,6 @@ Also add the following behavior:
 
 [Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
 
-### how to add recipe for your block
-Example:
-```jsonc
-[
-    {
-        "ingredientPattern": "PPP",
-        "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood" },
-        },
-        "width": 3,
-        "height": 1,
-        "output": {
-            "type": "block",
-            "code": "myblock", 
-            // the important part is to include attributes with desired types
-            "attributes": {
-                "types": {
-                    "wood": "{wood}"
-                }
-            } 
-        }
-    },
-    {
-        "ingredientPattern": "PSM",
-        "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood" },
-            "S": { "type": "item", "code": "game:stone-*", "name": "stone" },
-            "M": { "type": "item", "code": "game:ingot-*", "name": "metal" },
-        },
-        "width": 3,
-        "height": 1,
-        "output": {
-            "type": "block",
-            "code": "myblock", 
-            // the important part is to include attributes with desired types
-            "attributes": {
-                "types": {
-                    "wood": "{wood}",
-                    "metal": "{metal}",
-                    "stone": "{stone}"
-                }
-            } 
-        }
-    }
-]
-```
+### Adding recipe for your block
+
+[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe)

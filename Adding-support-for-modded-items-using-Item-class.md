@@ -15,7 +15,7 @@ Set the following class:
 ### creativeInventoryStacks
 
 There are two ways to add attribute-typed items to creative inventory and handbook:
-- use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
+- use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
 - use example below
 
 ```jsonc

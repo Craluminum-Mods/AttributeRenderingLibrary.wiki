@@ -1,3 +1,5 @@
+> Documentation is up-to-date for mod version 3.0.0-pre.3
+
 ## Important
 
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
@@ -7,12 +9,14 @@
 ### Items
 * [Attribute-based item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-behavior) (using behavior) - **Recommended**
 * [Attribute-based item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-items-using-Item-class) (using class) - **Optional**
-* [Attribute‐based backpack](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-backpack-behavior-for-modded-items)
 ### Blocks
 * [Attribute-based block](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior) - **Recommended**
 ### Other
-* [Attribute-based custom transforms](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-custom-transform-for-items-and-blocks)
-* [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
+* [Attribute-based custom transforms](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)
+* [Attribute‐based backpack](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBagTyped-behavior)
+* [Attribute‐based food tags](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
+* [Attribute‐based displayable properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)
+* [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
 
 ---
 

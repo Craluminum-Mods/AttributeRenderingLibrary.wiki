@@ -2,7 +2,7 @@
 
 All attributes and properties that are implemented for attribute-based items and blocks.
 
-Wearable properties can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-properties).
+Wearable properties can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties).
 
 If you search for any property [here](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CollectibleObject.html), you will find examples for various values like nutritionProps, tool type etc.
 

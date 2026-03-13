@@ -1,7 +1,7 @@
 ## Important
 
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
-* [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties)
+* [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)
 
 ## Tutorials
 ### Items

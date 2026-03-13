@@ -1,3 +1,5 @@
+> Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
+
 ## Code part
 > If your mod is purely content or your block uses VariantGroups for rotations, then skip to JSON part below.
 
@@ -11,47 +13,53 @@ public class MyBlock : BlockGeneric
 return base.OnTesselation(mesher, tessThreadTesselator);
 ```
 
-For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
+> For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
 
 ## JSON part
 
-All possible properties that can be used in the JSON part are described on the [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties) page.
+All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
-If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
-- `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
-- `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
-- `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
-
+> NOTE: If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
+> - `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
+> - `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
+> - `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
 
 ### class
 
-If your block has no class, set the following class:
+Set the following class if you need custom hitboxes and proper rendering of decal mesh:
 
 ```json
 "class": "BlockGeneric"
 ```
 
 ### entityBehaviors
-In `entityBehaviors: [ ]` (add one if there is none), add the following behavior:
-```jsonc
-// it is very important to add this behavior, even if no properties needed
-{ "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+
+> NOTE: It is very important to add this behavior
+
+Add the following block entity behavior:
+```json
+"entityBehaviors": [
+    { "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+]
 ```
 
 ### behaviors
-In `behaviors: [ ]` (add one if there is none), add the following behavior:
-```jsonc
-{
-    "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
-    "properties": {}
-}
+Add the following behavior:
+
+```json
+"behaviors": [
+    {
+        "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
+        "properties": {}
+    }
+]
 ```
 
 ### creativeInventoryStacks
 
-You have two ways to add your items to creative inventory and handbook:
+There are two ways to add attribute-typed items to creative inventory and handbook:
 - use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
-- add `creativeInventoryStacks: [ ]` and do the following (just an example):
+- use example below
 
 ```jsonc
 // adds our block to creative inventory and handbook

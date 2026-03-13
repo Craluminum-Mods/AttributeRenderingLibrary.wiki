@@ -28,7 +28,6 @@ Slot count
 }
 ```
 </details>
-
 <details>
 <summary>slotBgColor</summary>
 
@@ -40,7 +39,6 @@ Background color for slots
 }
 ```
 </details>
-
 <details>
 <summary>storageFlags</summary>
 
@@ -49,6 +47,17 @@ Determines which items can be put into a bag
 "storageFlags": {
     "key-value": 128,
     "key2-value2": 513
+}
+```
+</details>
+<details>
+<summary>tags</summary>
+
+Determines with which tags items can be put into a bag
+```json
+"tags": {
+    "key-value": ["tag1","tag2","tag3"],
+    "key2-value2": ["tag1","tag2"]
 }
 ```
 </details>

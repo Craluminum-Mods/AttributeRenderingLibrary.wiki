@@ -1,8 +1,8 @@
-## Code part
-
-No code needed
+> Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 ## JSON part
+
+All possible attributes that can be used in the JSON part are described [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 ### class
 
@@ -12,17 +12,15 @@ Set the following class:
 "class": "AttributeRenderingLibrary.ItemShapeTexturesFromAttributes"
 ```
 
-### attributes
-
-All possible attributes that can be used in the JSON part are described on the [Attributes and behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-behavior-properties) page.
-
 ### creativeInventoryStacks
 
-Add `creativeInventoryStacks: [ ]` and do the following (just an example):
+There are two ways to add attribute-typed items to creative inventory and handbook:
+- use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-(GenerateCreativeStacks-collectible-behavior))
+- use example below
 
 ```jsonc
 // adds our item to creative inventory and handbook
-"creativeInventoryStacks":  [
+"creativeInventoryStacks": [
     {
         // default creative tabs
         "tabs": ["general", "decorative"],

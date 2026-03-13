@@ -32,8 +32,6 @@ Set the following class if you need custom hitboxes and proper rendering of deca
 "class": "BlockGeneric"
 ```
 
-### entityBehaviors
-
 > NOTE: It is very important to add this behavior
 
 Add the following block entity behavior:
@@ -43,9 +41,7 @@ Add the following block entity behavior:
 ]
 ```
 
-### behaviors
-
-Add the following behavior:
+Also add the following behavior:
 
 ```jsonc
 "behaviors": [
@@ -60,40 +56,7 @@ Add the following behavior:
 
 ### creativeInventoryStacks
 
-There are two ways to add attribute-typed items to creative inventory and handbook:
-- use [GenerateCreativeStacks behavior](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
-- use example below
-
-```jsonc
-// adds our block to creative inventory and handbook
-"creativeInventoryStacks":  [
-    {
-        // default creative tabs
-        "tabs": ["general", "decorative"],
-        "stacks": [
-            // in this case, we add our block with all possible wood types, but we can make our block have more types, for example:
-            // "types": {
-            //    "wood": "birch",
-            //    "stone": "granite",
-            //    "metal": "iron"
-            // }
-
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "birch" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "oak" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "maple" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "pine" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "acacia" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "kapok" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "baldcypress" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "larch" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "redwood" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "ebony" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "walnut" } } },
-            { "type": "block", "code": "myblock", "attributes": { "types": { "wood": "purpleheart" } } }
-        ]
-    }
-]
-```
+[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
 
 ### how to add recipe for your block
 Example:

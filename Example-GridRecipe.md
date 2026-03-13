@@ -7,9 +7,9 @@ Example:
 ```json
 [
     {
-        "ingredientPattern": "PPP",
+        "ingredientPattern": "AAA",
         "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood" }
+            "A": { "type": "item", "code": "game:plank-*", "name": "wood" }
         },
         "width": 3,
         "height": 1,
@@ -24,17 +24,20 @@ Example:
 
             }
         }
-    },
+    }
+]
 ```
 
-You can also make make output with mutliple types. Example:
+It is also possible to make output with mutliple types. Example:
+
 ```json
+[
     {
-        "ingredientPattern": "PSM",
+        "ingredientPattern": "ABC",
         "ingredients": {
-            "P": { "type": "item", "code": "game:plank-*", "name": "wood" },
-            "S": { "type": "item", "code": "game:stone-*", "name": "stone" },
-            "M": { "type": "item", "code": "game:ingot-*", "name": "metal" }
+            "A": { "type": "item", "code": "game:plank-*", "name": "wood" },
+            "B": { "type": "item", "code": "game:stone-*", "name": "stone" },
+            "C": { "type": "item", "code": "game:ingot-*", "name": "metal" }
         },
         "width": 3,
         "height": 1,
@@ -51,6 +54,46 @@ You can also make make output with mutliple types. Example:
 
             }
         }
+    }
+]
+```
+
+To copy attributes from attribute-typed ingredient to output, use `copyAttributesFrom`. Example:
+
+```json
+[
+    {
+        "ingredientPattern": "A",
+        "ingredients": {
+            "A": { "type": "block", "code": "myotherblock" }
+        },
+
+        "copyAttributesFrom": "A",
+
+        "width": 1,
+        "height": 1,
+        "output": { "type": "block", "code": "myblock" }
+    }
+]
+```
+
+To merge attributes from multiple attribute-typed ingredients to output, use `mergeAttributesFrom`. Example:
+
+```json
+[
+    {
+        "ingredientPattern": "ABC",
+        "ingredients": {
+            "A": { "type": "block", "code": "firstblock" },
+            "B": { "type": "block", "code": "secondblock" },
+            "C": { "type": "block", "code": "thirdblock" }
+        },
+
+        "mergeAttributesFrom": [ "A", "B", "C" ],
+
+        "width": 3,
+        "height": 1,
+        "output": { "type": "block", "code": "myblock" }
     }
 ]
 ```

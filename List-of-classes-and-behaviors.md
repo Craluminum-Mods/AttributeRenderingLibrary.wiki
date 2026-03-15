@@ -21,9 +21,9 @@ Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` an
 
 ## Block Behavior (`behaviors`)
 - `AttributeRenderingLibrary.BlockShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
-- `AttributeRenderingLibrary.HorizontalOrientable` (vanilla behavior; properties)
-- `AttributeRenderingLibrary.HorizontalAttachable` (vanilla behavior; properties)
-- `AttributeRenderingLibrary.NWOrientable` (vanilla behavior; properties)
+- `AttributeRenderingLibrary.HorizontalOrientable` ([properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior))
+- `AttributeRenderingLibrary.HorizontalAttachable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable))
+- `AttributeRenderingLibrary.NWOrientable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable))
 
 ## Block Entity Behavior (`entityBehaviors`)
 - `AttributeRenderingLibrary.ShapeTexturesFromAttributes`

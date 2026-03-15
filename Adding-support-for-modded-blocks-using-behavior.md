@@ -19,11 +19,6 @@ return base.OnTesselation(mesher, tessThreadTesselator);
 
 All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
-> NOTE: If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
-> - `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
-> - `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
-> - `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
-
 Set the following class if you need custom hitboxes and proper rendering of decal mesh:
 
 ```json
@@ -51,6 +46,15 @@ Also add the following behavior:
     }
 ]
 ```
+
+> IMPORTANT: If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
+> - `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
+> - `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
+> - `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`
+>
+> They should be added before `AttributeRenderingLibrary.BlockShapeTexturesFromAttributes`, not after!
+>
+> [Example](https://github.com/Craluminum-Mods/DanaCanCook/blob/56e9743a1158b831edef7c70277c29507e38dd3a/DanaCanCook/assets/danacancook/blocktypes/cuttingboard.json#L11-L28) 
 
 ### creativeInventoryStacks
 

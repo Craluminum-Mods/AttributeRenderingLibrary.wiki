@@ -1,4 +1,4 @@
-# List of classes and behaviors
+> Documentation is up-to-date for library version 3.0.0-pre.3
 
 Here are listed all classes and behaviors that are implemented in the library. 
 

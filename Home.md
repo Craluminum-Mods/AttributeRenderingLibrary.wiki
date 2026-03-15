@@ -2,6 +2,7 @@
 
 ## Important
 
+* [List of classes and behaviors](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/List-of-classes-and-behaviors)
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 * [Attributes and properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)
 

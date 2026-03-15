@@ -3,7 +3,7 @@
 Here are listed all extra properties for attribute-based wearables. Other properties you can find [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 > NOTE: 
-> - These properties are only useable for Wearable and WearableAttachment behaviors
+> - These properties are only useable for `AttributeRenderingLibrary.Wearable` and `AttributeRenderingLibrary.WearableAttachment` behaviors
 > - Behavior version uses `"properties": { }` only and ignores `"attributes": { }`
 
 <!--<details><summary>PROPERTY_NAME</summary>

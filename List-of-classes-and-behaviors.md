@@ -1,0 +1,29 @@
+# List of classes and behaviors
+
+> NOTE: Behaviors use their own `properties`, while classes use `attributes`
+
+Items can only use `Collectible Behavior` and `Item` class.
+
+Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` and `Block Entity Behavior`.
+
+## Collectible Behavior (`behaviors`)
+- `AttributeRenderingLibrary.ShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
+- `AttributeRenderingLibrary.WearableAttachment` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
+- `AttributeRenderingLibrary.Wearable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
+- `AttributeRenderingLibrary.ContainedTransform` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior))
+- `AttributeRenderingLibrary.HeldBagTyped` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBagTyped-behavior)
+- `AttributeRenderingLibrary.DisplayableProps` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)
+- `AttributeRenderingLibrary.FoodTags` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
+- `AttributeRenderingLibrary.GenerateCreativeStacks` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks))
+
+## Item (`class`)
+- `AttributeRenderingLibrary.ItemShapeTexturesFromAttributes` ([attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
+
+## Block Behavior (`behaviors`)
+- `AttributeRenderingLibrary.BlockShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
+- `AttributeRenderingLibrary.HorizontalOrientable` (vanilla behavior; properties)
+- `AttributeRenderingLibrary.HorizontalAttachable` (vanilla behavior; properties)
+- `AttributeRenderingLibrary.NWOrientable` (vanilla behavior; properties)
+
+## Block Entity Behavior (`entityBehaviors`)
+- `AttributeRenderingLibrary.ShapeTexturesFromAttributes`

@@ -17,7 +17,7 @@ Add the following behavior:
 ]
 ```
 
-> NOTE: Everything listed below can only be used in properties
+> NOTE: Everything listed below can only be used in behavior's own `properties`
 
 <details>
 <summary>displayable</summary>

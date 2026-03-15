@@ -17,7 +17,7 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in properties.
+> NOTE: Everything listed below can only be used in behavior's own `properties`
 
 ## variantgroups
 This property is equivalent to the base game's [VariantGroups](https://apidocs.vintagestory.at/json-docs/jsondocs/Vintagestory.ServerMods.NoObf.RegistryObjectType.html#Vintagestory_ServerMods_NoObf_RegistryObjectType_VariantGroups), which defines all groups from which the itemstacks in the creative inventory will be created. The main difference is that unlike the base game, which creates unique items, these variant groups will show up in the attributes instead.

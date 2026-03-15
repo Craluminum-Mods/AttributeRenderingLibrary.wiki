@@ -19,9 +19,9 @@
 * [CreativeInventoryStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks) example
 * [GridRecipe](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe) example
 
----
+## NuGet
 
-[NuGet](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
+[Link](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
 
 To reference the library in the code mod, add the following to your csproj file (use higher version if you need more features):
 ```xml

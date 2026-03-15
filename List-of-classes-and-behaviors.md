@@ -1,8 +1,10 @@
 # List of classes and behaviors
 
+Here are listed all classes and behaviors that are implemented in the library. 
+
 > NOTE: Behaviors use their own `properties`, while classes use `attributes`
 
-Items can only use `Collectible Behavior` and `Item` class.
+Items can use `Collectible Behavior` and `Item` class.
 
 Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` and `Block Entity Behavior`.
 

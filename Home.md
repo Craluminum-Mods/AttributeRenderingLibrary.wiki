@@ -15,6 +15,7 @@
 * [Attribute‐based backpack](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBagTyped-behavior)
 * [Attribute‐based food tags](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
 * [Attribute‐based displayable properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)
+* [Attribute‐based healing item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)
 * [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)
 * [CreativeInventoryStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks) example
 * [GridRecipe](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe) example

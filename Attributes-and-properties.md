@@ -836,6 +836,7 @@ Used for:
 - Blocks
 
 Properties that can be used in this property:
+- `attachedShape`
 - `attachedShapeBySlotCode`
 - `categoryCode`
 - `disableElements`
@@ -852,6 +853,9 @@ Example:
     "categoryCode": {
         "type-crock": "pot",
         "type-gear": "gear"
+    },
+    "attachedShape": {
+        "type-caparison": { "base": "game:item/wearable/hooved/elk/caparison" }
     },
     "attachedShapeBySlotCode": {
         "type-crock": {

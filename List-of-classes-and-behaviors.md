@@ -17,6 +17,7 @@ Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` an
 - `AttributeRenderingLibrary.DisplayableProps` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior))
 - `AttributeRenderingLibrary.FoodTags` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior))
 - `AttributeRenderingLibrary.HealingItem` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior))
+- `AttributeRenderingLibrary.GroundStoredProcessable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior))
 - `AttributeRenderingLibrary.GenerateCreativeStacks` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
 
 ## Item (`class`)

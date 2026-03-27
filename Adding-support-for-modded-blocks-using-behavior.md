@@ -1,7 +1,10 @@
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-## Code part
+# Code part
+
 > If your mod is purely content or your block uses VariantGroups for rotations, then skip to JSON part below.
+
+<details>
 
 If block implements custom `Block` class, it should inherit from BlockGeneric, otherwise collisions, selections and decals won't work properly.
 For example:
@@ -15,7 +18,9 @@ return base.OnTesselation(mesher, tessThreadTesselator);
 
 > For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
 
-## JSON part
+</details>
+
+# JSON part
 
 All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
@@ -56,10 +61,6 @@ Also add the following behavior:
 >
 > [Example](https://github.com/Craluminum-Mods/DanaCanCook/blob/56e9743a1158b831edef7c70277c29507e38dd3a/DanaCanCook/assets/danacancook/blocktypes/cuttingboard.json#L11-L28) 
 
-### creativeInventoryStacks
+[Adding the block to creative inventory and handbook](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
 
-[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
-
-### Adding recipe for your block
-
-[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe)
+[Adding recipe for the block](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe)

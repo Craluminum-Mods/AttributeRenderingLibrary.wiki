@@ -1,7 +1,5 @@
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-## JSON part
-
 All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 Set the following class:
@@ -10,10 +8,6 @@ Set the following class:
 "class": "AttributeRenderingLibrary.ItemShapeTexturesFromAttributes"
 ```
 
-### creativeInventoryStacks
+[Adding the item to creative inventory and handbook](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
 
-[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
-
-### Adding recipe for your item
-
-[Example](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe)
+[Adding recipe for the item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe)

@@ -19,7 +19,7 @@ Add the following behavior:
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 
-[Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/6a79fd8a9f9d344102f84bd9cdff91bf22afca59/CollectibleBehavior/CollectibleBehaviorHealingItem.cs#L15-L40)
+[Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/master/CollectibleBehavior/CollectibleBehaviorHealingItem.cs)
 
 > Better examples will appear once base game gets better examples
 

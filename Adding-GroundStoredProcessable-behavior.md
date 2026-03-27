@@ -19,7 +19,7 @@ Add the following behavior:
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 
-[Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/6a79fd8a9f9d344102f84bd9cdff91bf22afca59/CollectibleBehavior/BehaviorGroundStoredProcessable.cs#L38-L97)
+[Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/master/CollectibleBehavior/BehaviorGroundStoredProcessable.cs)
 
 <details><summary>ProcessTime</summary>
 

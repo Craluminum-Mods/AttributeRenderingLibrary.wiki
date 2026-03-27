@@ -73,7 +73,7 @@ Example:
 </details>
 <details><summary>ShapeInventory</summary>
 
-Model of the held block.
+Model of the held block (when in hand, dropped or in gui slot)
 
 > NOTE: This property can only be used for blocks!
 
@@ -199,6 +199,43 @@ Used for:
 Example:
 ```json
 "textures": {
+    "key-value": {
+    	"charcoal": { "base": "block/coal/charcoal" },
+	    "coke": { "base": "block/coal/coke" },
+	    "ore-anthracite": { "base": "block/coal/anthracite" },
+	    "ore-lignite": { "base": "block/coal/lignite" },
+	    "ore-bituminouscoal": { "base": "block/coal/bituminous" },
+	    "ember": { "base": "block/coal/ember" }
+    },
+    "key2-value2": {
+    	"charcoal": { "base": "block/coal/charcoal" },
+	    "coke": { "base": "block/coal/coke" },
+	    "ore-anthracite": { "base": "block/coal/anthracite" },
+	    "ore-lignite": { "base": "block/coal/lignite" },
+	    "ore-bituminouscoal": { "base": "block/coal/bituminous" },
+	    "ember": { "base": "block/coal/ember" }
+    }
+}
+```
+</details>
+<details><summary>TexturesInventory</summary>
+
+Textures of the held block (when in hand, dropped or in gui slot)
+
+> NOTE: This property can only be used for blocks!
+
+Used in:
+- Behavior properties
+- Attributes
+
+Used for:
+- Blocks
+
+[Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Client.CompositeTexture.html)
+
+Example:
+```json
+"texturesInventory": {
     "key-value": {
     	"charcoal": { "base": "block/coal/charcoal" },
 	    "coke": { "base": "block/coal/coke" },

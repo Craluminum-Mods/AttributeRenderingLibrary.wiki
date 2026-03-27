@@ -2,8 +2,6 @@
 
 Allows you to adjust size, model and transform of the attribute-typed item/block when stored on shelf etc.
 
-## JSON part
-
 Add the following behavior:
 
 ```jsonc
@@ -16,6 +14,8 @@ Add the following behavior:
     }
 ]
 ```
+
+# properties
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 

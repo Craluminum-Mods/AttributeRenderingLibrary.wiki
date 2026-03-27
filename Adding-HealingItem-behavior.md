@@ -2,8 +2,6 @@
 
 Allows you to make custom healing item from attribute-typed item / block (held).
 
-## JSON part
-
 Add the following behavior:
 
 ```jsonc
@@ -17,14 +15,15 @@ Add the following behavior:
 ]
 ```
 
+# properties
+
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 
 [Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/6a79fd8a9f9d344102f84bd9cdff91bf22afca59/CollectibleBehavior/CollectibleBehaviorHealingItem.cs#L15-L40)
 
 > Better examples will appear once base game gets better examples
 
-<details>
-<summary>Health</summary>
+<details><summary>Health</summary>
 
 How many health points to add.
 
@@ -36,8 +35,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>ApplicationTimeSec</summary>
+<details><summary>ApplicationTimeSec</summary>
 
 How long in real-time seconds it should take to apply the healing item.
 
@@ -49,8 +47,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>MaxApplicationTimeSec</summary>
+<details><summary>MaxApplicationTimeSec</summary>
 
 How long in real-time seconds it should take to apply the healing item even if armor is slowing application time.
 
@@ -62,8 +59,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>Ticks</summary>
+<details><summary>Ticks</summary>
 
 Example:
 ```json
@@ -73,8 +69,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>EffectDurationSec</summary>
+<details><summary>EffectDurationSec</summary>
 
 How fast in real-time seconds should the healing effect apply all health points.
 
@@ -86,8 +81,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>CancelInAir</summary>
+<details><summary>CancelInAir</summary>
 
 Control whether player should be able to heal with this item while falling/jumping.
 
@@ -99,8 +93,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>CancelWhileSwimming</summary>
+<details><summary>CancelWhileSwimming</summary>
 
 Control whether player should be able to heal with this item while swimming.
 
@@ -112,8 +105,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>Sound</summary>
+<details><summary>Sound</summary>
 
 Sound produced when the healing item is being applied.
 
@@ -125,8 +117,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>AppliedSound</summary>
+<details><summary>AppliedSound</summary>
 
 Sound produced after the healing item is applied.
 
@@ -138,8 +129,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>SoundRange</summary>
+<details><summary>SoundRange</summary>
 
 Sound range in blocks when the healing item is being applied.
 
@@ -151,8 +141,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>CanRevive</summary>
+<details><summary>CanRevive</summary>
 
 Determines whether this healing item can revive other players / tamed animals.
 
@@ -164,8 +153,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>AffectedByArmor</summary>
+<details><summary>AffectedByArmor</summary>
 
 Determines whether application speed of this healing item can be affected by armor.
 
@@ -177,8 +165,7 @@ Example:
 }
 ```
 </details>
-<details>
-<summary>DelayToCancelSec</summary>
+<details><summary>DelayToCancelSec</summary>
 
 Not implemented.
 

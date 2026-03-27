@@ -1,4 +1,4 @@
-> Documentation is up-to-date for library version 3.0.0-pre.3
+> Documentation is up-to-date for library version 3.0.0-pre.5
 
 ## Important
 * [List of classes and behaviors](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/List-of-classes-and-behaviors)

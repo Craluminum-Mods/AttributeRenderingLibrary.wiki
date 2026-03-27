@@ -2,8 +2,6 @@
 
 Allows you to assign custom food tags for attribute-typed item / block (held).
 
-## JSON part
-
 Add the following behavior:
 
 ```jsonc
@@ -16,6 +14,8 @@ Add the following behavior:
     }
 ]
 ```
+
+# properties
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 

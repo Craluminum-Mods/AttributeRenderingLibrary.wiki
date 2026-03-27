@@ -2,20 +2,20 @@
 
 Allows you to set custom transform for attribute-typed item/block.
 
-## JSON part
-
 Add the following behavior:
 
 ```jsonc
 "behaviors": [
     {
-        "name": "AttributeRenderingLibrary.ContainedTransform",
+        "name": "AttributeRenderingLibrary.CustomTransform",
         "properties": {
             // add properties here
         }
     }
 ]
 ```
+
+# properties
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 

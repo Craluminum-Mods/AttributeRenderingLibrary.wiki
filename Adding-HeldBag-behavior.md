@@ -2,20 +2,20 @@
 
 Allows you to make custom bag/backpack that can store items.
 
-## JSON part
-
 Add the following behavior:
 
 ```jsonc
 "behaviors": [
     {
-        "name": "AttributeRenderingLibrary.HeldBagTyped",
+        "name": "AttributeRenderingLibrary.HeldBag",
         "properties": {
             // add properties here
         }
     }
 ]
 ```
+
+# properties
 
 > NOTE: Everything listed below can only be used in behavior's own `properties`
 

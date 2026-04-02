@@ -1,4 +1,4 @@
-> Documentation is up-to-date for library version 3.0.0-pre.5
+> Documentation is up-to-date for library version 3.0.0-pre.8
 
 ## Important
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
@@ -17,6 +17,7 @@
 * [Attribute‐based food tags](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
 * [Attribute‐based displayable properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)
 * [Attribute‐based healing item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)
+* [Attribute‐based smithing ingredient](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior)
 * [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)
 * [CreativeInventoryStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks) example
 * [GridRecipe](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe) example

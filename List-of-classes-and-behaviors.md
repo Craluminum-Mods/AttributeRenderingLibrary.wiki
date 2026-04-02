@@ -1,4 +1,4 @@
-> Documentation is up-to-date for library version 3.0.0-pre.5
+> Documentation is up-to-date for library version 3.0.0-pre.8
 
 Here are listed all classes and behaviors that are implemented in the library. 
 

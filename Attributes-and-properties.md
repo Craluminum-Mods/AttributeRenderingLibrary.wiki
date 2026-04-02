@@ -1093,3 +1093,42 @@ Example:
 }
 ```
 </details>
+<details><summary>Handbook</summary>
+
+Allows to override how item/block behaves in handbook.
+
+Used in:
+- Behavior properties
+- Attributes
+
+Used for:
+- Blocks
+- Items
+
+Properties that can be used in this property:
+- `pageCode` (for custom pages and/or redirecting "open handbook" event to other stacks)
+- `codeForGrouping` (similar functionality to base game `handbook: groupBy`)
+- `wildcardForGrouping` (similar functionality to base game `handbook: groupBy`)
+
+> NOTE: 
+> - Only properties inside this property can be used for pattern matching
+> - Can only be used as `STFA_handbook`, because `handbook` is already used by the base game
+
+Example:
+```json
+"STFA_handbook": {
+    "pageCode": {
+        "key-value": "craftinginfo-pie",
+        "key2-value2": "modid:item-something-{ types: { wood: oak } }"
+    },
+    "codeForGrouping": {
+        "key-value": "item-example-*",
+        "key2-value2": "item-example-wood-{wood}-metal-{metal}"
+    },
+    "wildcardForGrouping": {
+        "key-value": "item-example-*",
+        "key2-value2": "item-example-wood-{wood}-metal-{metal}"
+    }
+}
+```
+</details>

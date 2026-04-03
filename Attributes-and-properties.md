@@ -6,7 +6,11 @@ Wearable properties can be found [here](https://github.com/Craluminum-Mods/Attri
 
 If you search for any property [here](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CollectibleObject.html), you will find examples for various values like nutritionProps, tool type etc.
 
-> NOTE: Behaviors use `"properties": { }` only and ignore `"attributes": { }`.
+>[!Warning]
+> Behaviors use `"properties": { }` only and ignore `"attributes": { }`.
+
+>[!Note]
+> If you need to set any attribute like in normal "attributes", but want to do it per type, then [click here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/ARL-Attributes).
 
 <!--<details><summary>PROPERTY_NAME</summary>
 

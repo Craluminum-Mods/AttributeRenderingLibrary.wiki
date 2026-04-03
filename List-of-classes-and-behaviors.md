@@ -3,9 +3,6 @@
 
 Here are listed all classes and behaviors that are implemented in the library. 
 
-> [!Warning]
-> Behaviors use their own `"properties"`, while classes use `"attributes"`.
-
 Items can use `Collectible Behavior` and `Item` class.
 
 Blocks can use `Collectible Behavior` (with a few exceptions), `Block Behavior` and `Block Entity Behavior`.

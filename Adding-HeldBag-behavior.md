@@ -42,8 +42,8 @@ Background color for slots
 Example:
 ```json
 "slotBgColor": {
-    "key-value": "#99FFFF",
-    "key2-value2": "#FF88CC"
+    "key-value": `"#99FFFF"`,
+    "key2-value2": `"#FF88CC"`
 }
 ```
 </details>

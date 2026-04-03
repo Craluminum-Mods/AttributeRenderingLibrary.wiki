@@ -1,3 +1,4 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 Allows to use item/block on an anvil as an ingredient for smithing recipes.
@@ -17,7 +18,8 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in behavior's own `properties`
+> [!Note]
+> Everything listed below can only be used in behavior's own `properties`
 
 <details><summary>WorkableTemperature</summary>
 
@@ -64,7 +66,10 @@ Example:
 
 Determines what metal type output stack should have.
 
-> NOTE: specified metal variant should exist for both `game:workitem` and `game:ingot` items
+> [!Warning]
+> The specified metal variant should exist for both base game items:
+> - `game:workitem`
+> - `game:ingot`
 
 Example:
 ```json
@@ -78,7 +83,8 @@ Example:
 
 The size of the item in voxels that will be on an anvil;
 
-> It is recommended to stay within 16x8x16 boundaries.
+> [!Caution]
+> Make sure to stay within 16x6x16 boundaries.
 
 Example:
 ```json
@@ -92,13 +98,14 @@ Example:
 
 The offset of the item in voxels that determines where exactly it will be placed on anvil.
 
-> It is recommended to stay within 6-8 for X or Y offset.
+> [!Caution]
+> Only use values within 6-8 for X or Y offset, otherwise voxels might get placed outside of working area.
 
 Example:
 ```json
 "offset": {
-    "key-value": { "x": 4, "y": 6 },
-    "key2-value2": { "x": 4, "y": 6 }
+    "key-value": { "x": 6, "y": 6 },
+    "key2-value2": { "x": 8, "y": 6 }
 }
 ```
 </details>

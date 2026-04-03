@@ -1,16 +1,15 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-All attributes and properties that are implemented for attribute-based items and blocks.
+All `"attributes"` and `"properties"` that are implemented for attribute-based items and blocks.
 
-Wearable properties can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties).
+See [Wearable behavior properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties) for wearable-specific properties.
 
-If you search for any property [here](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CollectibleObject.html), you will find examples for various values like nutritionProps, tool type etc.
-
->[!Warning]
+> [!Warning]
 > Behaviors use `"properties": { }` only and ignore `"attributes": { }`.
 
->[!Note]
-> If you need to set any attribute like in normal "attributes", but want to do it per type, then [click here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/ARL-Attributes).
+> [!Note]
+> If you need to set any attribute like in normal `"attributes"`, but want to do it per type, [read about ARL attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/ARL-Attributes).
 
 <!--<details><summary>PROPERTY_NAME</summary>
 
@@ -79,14 +78,12 @@ Example:
 
 Model of the held block (when in hand, dropped or in gui slot)
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
 - Attributes
-
-Used for:
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CompositeShape.html)
 
@@ -124,6 +121,7 @@ Example:
 
 If set will only tesselate elements with given name in the item/block model.
 
+> [!Note]
 > Gets combined with `Shape.SelectiveElements`
 
 Used in:
@@ -146,7 +144,8 @@ Example:
 
 If set will not tesselate elements with given name in the item/block model.
 
-> NOTE: Combines values of all matched keys
+> [!Note]
+> Combines values of all matched keys
 
 Used in:
 - Behavior properties
@@ -168,7 +167,8 @@ Example:
 
 If set will only tesselate elements with given name in the item/block model.
 
-> NOTE: Combines values of all matched keys
+> [!Note]
+> Combines values of all matched keys
 
 Used in:
 - Behavior properties
@@ -226,7 +226,8 @@ Example:
 
 Textures of the held block (when in hand, dropped or in gui slot)
 
-> NOTE: This property can only be used for blocks!
+> [!Note]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -883,10 +884,10 @@ Properties that can be used in this property:
 - `disableElements`
 - `keepElements`
 
-> NOTE: 
+> [!Note] 
 > - Only properties inside this property can be used for pattern matching
 > - Can only be used as `STFA_attachableToEntity`, because `attachableToEntity` is already used by the base game
-> - `texturePrefixCode` is already properly handled in the code and will be ignored if used here.
+> - `texturePrefixCode` is already properly handled in the code and will be ignored if used here
 
 Example:
 ```json
@@ -924,7 +925,8 @@ Example:
 
 The items that should drop from breaking this block.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -951,7 +953,8 @@ Example:
 
 The mining tier required to break this block.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -972,7 +975,8 @@ Example:
 
 A way to categorize blocks. Used for getting the mining speed for each tool type, amongst other things.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -995,7 +999,8 @@ Example:
 
 Set a decimal between 0.0 and 1.0 to determine if this block is solid enough to block liquid flow on that side - how high the barrier is.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -1016,7 +1021,8 @@ Example:
 
 Used to define custom block collisions.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -1047,7 +1053,8 @@ Example:
 
 Used to define custom block hitbox.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -1074,7 +1081,8 @@ Example:
 
 Used to overwrite both collisionBoxes and selectionBoxes.
 
-> NOTE: This property can only be used for blocks!
+> [!Warning]
+> This property can only be used for blocks!
 
 Used in:
 - Behavior properties
@@ -1114,7 +1122,7 @@ Properties that can be used in this property:
 - `codeForGrouping` (similar functionality to base game `handbook: groupBy`)
 - `wildcardForGrouping` (similar functionality to base game `handbook: groupBy`)
 
-> NOTE: 
+> [!Note]
 > - Only properties inside this property can be used for pattern matching
 > - Can only be used as `STFA_handbook`, because `handbook` is already used by the base game
 

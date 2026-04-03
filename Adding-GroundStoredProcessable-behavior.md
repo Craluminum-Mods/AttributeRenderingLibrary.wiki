@@ -1,3 +1,4 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 Allows an item to be processed with the right mouse button when in ground storage.
@@ -17,7 +18,8 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in behavior's own `properties`
+> [!Note]
+> Everything listed below can only be used in behavior's own `properties`
 
 [Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/master/CollectibleBehavior/BehaviorGroundStoredProcessable.cs)
 

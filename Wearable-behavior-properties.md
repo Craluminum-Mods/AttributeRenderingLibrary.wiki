@@ -1,10 +1,11 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
-Here are listed all extra properties for attribute-based wearables. Other properties you can find [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
+Here are listed all extra properties for attribute-based wearables. For other properties, [see Attributes and properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
-> NOTE: 
-> - These properties are only useable for `AttributeRenderingLibrary.Wearable` and `AttributeRenderingLibrary.WearableAttachment` behaviors
-> - Behavior version uses `"properties": { }` only and ignores `"attributes": { }`
+> [!Note]
+> - These properties are only usable for `AttributeRenderingLibrary.Wearable` and `AttributeRenderingLibrary.WearableAttachment` behaviors.
+> - Behavior version uses `"properties": { }` only and ignores `"attributes": { }`.
 
 <!--<details><summary>PROPERTY_NAME</summary>
 

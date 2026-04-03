@@ -1,3 +1,4 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 Allows you to assign custom food tags for attribute-typed item / block (held).
@@ -17,7 +18,8 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in behavior's own `properties`
+> [!Note]
+> Everything listed below can only be used in behavior's own `properties`
 
 <details>
 <summary>foodTags</summary>

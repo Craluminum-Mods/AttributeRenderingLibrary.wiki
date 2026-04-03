@@ -1,14 +1,16 @@
+> [!Note]
 > Documentation is up-to-date for library version 3.0.0-pre.8
 
 Here are listed all classes and behaviors that are implemented in the library. 
 
-> NOTE: Behaviors use their own `properties`, while classes use `attributes`
+> [!Warning]
+> Behaviors use their own `"properties"`, while classes use `"attributes"`.
 
 Items can use `Collectible Behavior` and `Item` class.
 
-Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` and `Block Entity Behavior`.
+Blocks can use `Collectible Behavior` (with a few exceptions), `Block Behavior` and `Block Entity Behavior`.
 
-## Collectible Behavior (`behaviors`)
+## Collectible Behavior
 - `AttributeRenderingLibrary.ShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
 - `AttributeRenderingLibrary.WearableAttachment` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
 - `AttributeRenderingLibrary.Wearable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
@@ -21,14 +23,14 @@ Blocks can use `Collectible Behavior` (with few exceptions), `Block Behavior` an
 - `AttributeRenderingLibrary.AnvilWorkable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior))
 - `AttributeRenderingLibrary.GenerateCreativeStacks` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
 
-## Item (`class`)
+## Item
 - `AttributeRenderingLibrary.ItemShapeTexturesFromAttributes` ([attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
 
-## Block Behavior (`behaviors`)
+## Block Behavior
 - `AttributeRenderingLibrary.BlockShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
 - `AttributeRenderingLibrary.HorizontalOrientable` ([properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior))
 - `AttributeRenderingLibrary.HorizontalAttachable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable))
 - `AttributeRenderingLibrary.NWOrientable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable))
 
-## Block Entity Behavior (`entityBehaviors`)
-- `AttributeRenderingLibrary.ShapeTexturesFromAttributes`
+## Block Entity Behavior
+- `AttributeRenderingLibrary.ShapeTexturesFromAttributes` (no properties)

@@ -1,6 +1,7 @@
 Examples for adding recipes for your item/block.
 
-> NOTE: In the example below we do this for block, for items you need to use `"type": "item"`
+> [!Note]
+> In the example below we do this for block, for items you need to use `"type": "item"`
 
 Example:
 

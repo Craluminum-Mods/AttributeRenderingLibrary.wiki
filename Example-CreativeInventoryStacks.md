@@ -2,7 +2,8 @@ There are two ways to add attribute-typed items/blocks to creative inventory and
 - [GenerateCreativeStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior) behavior
 - or use example below
 
-> NOTE: In the example below we do this for block, for items you need to use `"type": "item"`
+> [!Note]
+> In the example below we do this for block, for items you need to use `"type": "item"`
 
 Example:
 ```json

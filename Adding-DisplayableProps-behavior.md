@@ -1,3 +1,4 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 Allows you to adjust size, model and transform of the attribute-typed item/block when stored on shelf etc.
@@ -17,7 +18,8 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in behavior's own `properties`
+> [!Note]
+> Everything listed below can only be used in behavior's own `properties`
 
 <details>
 <summary>displayable</summary>

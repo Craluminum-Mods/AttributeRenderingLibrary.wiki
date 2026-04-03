@@ -1,10 +1,12 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 # Code part
-
+> [!Note]
 > If your mod is purely content or your block uses VariantGroups for rotations, then skip to JSON part below.
 
 <details>
+<summary>Click here to see tutorial for code part</summary>
 
 If block implements custom `Block` class, it should inherit from BlockGeneric, otherwise collisions, selections and decals won't work properly.
 For example:
@@ -16,13 +18,14 @@ public class MyBlock : BlockGeneric
 return base.OnTesselation(mesher, tessThreadTesselator);
 ```
 
+> [!Warning]
 > For blocks with custom rotation that doesn't rotate shape with `Shape.rotateY`, you need to create your own behavior that inherits `BlockBehaviorShapeTexturesFromAttributes`, then override `GetRotation` (e.g. if your block [has rotation like MeshAngle from BlockEntityGroundStorage](https://github.com/anegostudios/vssurvivalmod/blob/099f168f61b1bcab1ea98170e621081f04767840/BlockEntity/BEGroundStorage.cs#L154)).
 
 </details>
 
 # JSON part
 
-All possible properties/attributes that can be used in the JSON part can be found [here](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
+For all possible properties/attributes that can be used in the JSON part, see [Attributes and properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 Set the following class if you need custom hitboxes and proper rendering of decal mesh:
 
@@ -30,14 +33,13 @@ Set the following class if you need custom hitboxes and proper rendering of deca
 "class": "BlockGeneric"
 ```
 
-> NOTE: It is very important to add this behavior
-
-Add the following block entity behavior:
-```json
-"entityBehaviors": [
-    { "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
-]
-```
+> [!Important]
+> Make sure to add the following block entity behavior:
+> ```json
+> "entityBehaviors": [
+>     { "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+> ]
+> ```
 
 Also add the following behavior:
 
@@ -52,7 +54,8 @@ Also add the following behavior:
 ]
 ```
 
-> IMPORTANT: If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
+> [!Warning]
+> If block uses the following vanilla behaviors, you need to replace them with modded behaviors:
 > - `HorizontalOrientable` => `AttributeRenderingLibrary.HorizontalOrientable`
 > - `HorizontalAttachable` => `AttributeRenderingLibrary.HorizontalAttachable`
 > - `NWOrientable` => `AttributeRenderingLibrary.NWOrientable`

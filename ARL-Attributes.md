@@ -9,7 +9,7 @@
 
 For example, we have an item with two types, one has `type` set to `plushie` and the other to `blockeater`.
 
-We want to make `plushie` placeable on shelves, but we don't want `blockeater` to be placed on shelves either, because, well.. it eats blocks.
+We want to make `plushie` placeable on shelves, but we don't want `blockeater` to be placed on shelves, because, well.. it eats blocks.
 
 Example:
 ```json

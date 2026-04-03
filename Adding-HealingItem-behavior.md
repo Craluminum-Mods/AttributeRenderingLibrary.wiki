@@ -1,3 +1,4 @@
+> [!Important]
 > Make sure to familiarize yourself with the library's syntax: [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
 
 Allows you to make custom healing item from attribute-typed item / block (held).
@@ -17,11 +18,12 @@ Add the following behavior:
 
 # properties
 
-> NOTE: Everything listed below can only be used in behavior's own `properties`
+> [!Note]
+> Everything listed below can only be used in behavior's own `properties`
 
 [Example / Available values](https://github.com/anegostudios/vssurvivalmod/blob/master/CollectibleBehavior/CollectibleBehaviorHealingItem.cs)
 
-> Better examples will appear once base game gets better examples
+> Better examples will appear once base game documentation gets better examples
 
 <details><summary>Health</summary>
 

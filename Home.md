@@ -25,11 +25,11 @@
 
 ## NuGet
 
-[Link](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
+[CraluminumMods.VintageStory.AttributeRenderingLibrary](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
 
-To reference the library in the code mod, add the following to your csproj file (use higher version if you need more features):
+To reference the library in your code mod, add the following to your `.csproj` file:
 ```xml
 <ItemGroup>
-    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.3" PrivateAssets="all" />
+    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.8" PrivateAssets="all" />
 </ItemGroup>
 ```

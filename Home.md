@@ -1,5 +1,5 @@
 > [!Note]
-> Documentation is up-to-date for library version 3.0.0-pre.8
+> Documentation is up-to-date for library version 3.0.0-pre.9
 
 ## Important
 * [Attribute‐based Matching](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching)
@@ -30,6 +30,6 @@
 To reference the library in your code mod, add the following to your `.csproj` file:
 ```xml
 <ItemGroup>
-    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.8" PrivateAssets="all" />
+    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.9" PrivateAssets="all" />
 </ItemGroup>
 ```

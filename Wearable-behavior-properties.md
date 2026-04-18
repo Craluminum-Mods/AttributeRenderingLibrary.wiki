@@ -4,20 +4,24 @@
 Here are listed all extra properties for attribute-based wearables. For other properties, [see Attributes and properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties).
 
 > [!Note]
-> - These properties are only usable for `AttributeRenderingLibrary.Wearable` and `AttributeRenderingLibrary.WearableAttachment` behaviors.
-> - Behavior version uses `"properties": { }` only and ignores `"attributes": { }`.
+> Behaviors use `"properties": { }` only and ignore `"attributes": { }`.
+
+
+| Property                      | Used in                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------- |
+| IsFoldable                    | `AttributeRenderingLibrary.Wearable`, `AttributeRenderingLibrary.WearableAttachment`  |
+| VisibleDamageEffect           | `AttributeRenderingLibrary.Wearable`, `AttributeRenderingLibrary.WearableAttachment`  |
+| ClothesCategory               | `AttributeRenderingLibrary.Wearable`                                                  |
+| StatModifiers                 | `AttributeRenderingLibrary.Wearable`                                                  |
+| ProtectionModifiers           | `AttributeRenderingLibrary.Wearable`                                                  |
+| DefaultProtLoss               | `AttributeRenderingLibrary.Wearable`                                                  |
+| FootStepSound                 | `AttributeRenderingLibrary.Wearable`                                                  |
+| Warmth                        | `AttributeRenderingLibrary.Wearable`                                                  |
+
 
 <!--<details><summary>PROPERTY_NAME</summary>
 
 PLACEHOLDER_DESC
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```json
@@ -32,10 +36,6 @@ Example:
 
 Not implemented.
 
-Used in:
-- WearableAttachment behavior
-- Wearable behavior
-
 Example:
 ```json
 "isFoldable": {
@@ -48,10 +48,6 @@ Example:
 
 Whether durability damage should affect the item model.
 
-Used in:
-- WearableAttachment behavior
-- Wearable behavior
-
 Example:
 ```json
 "visibleDamageEffect": {
@@ -63,9 +59,6 @@ Example:
 <details><summary>ClothesCategory</summary>
 
 Determines clothing type of this wearable.
-
-Used in:
-- Wearable behavior
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumCharacterDressType.html)
 
@@ -80,9 +73,6 @@ Example:
 <details><summary>StatModifiers</summary>
 
 How much and what stats of its wearer (player/entity) the armor should affect.
-
-Used in:
-- Wearable behavior
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.StatModifiers.html)
 
@@ -110,9 +100,6 @@ Protection values of the armor.
 
 Whether durability damage should affect the item model.
 
-Used in:
-- Wearable behavior
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.ProtectionModifiers.html)
 
 Example:
@@ -139,9 +126,6 @@ Example:
 
 Default protection loss values of the armor.
 
-Used in:
-- Wearable behavior
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.ProtectionModifiers.html)
 
 Example:
@@ -161,9 +145,6 @@ Example:
 <details><summary>FootStepSound</summary>
 
 What sounds this clothing should make when wearer is moving.
-
-Used in:
-- Wearable behavior
 
 Example:
 ```json

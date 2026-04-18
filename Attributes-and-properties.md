@@ -7,20 +7,61 @@ See [Wearable behavior properties](https://github.com/Craluminum-Mods/AttributeR
 
 If you need to set any attribute like in normal `"attributes"`, but want to do it per type, [read about ARL attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/ARL-Attributes).
 
-> [!Warning]
+> [!Note]
 > Behaviors use `"properties": { }` only and ignore `"attributes": { }`.
+
+
+| Property                          | Used for                      | Used in                                   |
+| --------------------------------- | ----------------------------- | ----------------------------------------- |
+| Tags                              | Blocks / Items                | Behavior properties / Attributes          |
+| Shape                             | Blocks / Items                | Behavior properties / Attributes          |
+| ShapeInventory                    | Blocks                        | Behavior properties                       |
+| ShapeIgnoreElements               | Blocks / Items                | Behavior properties / Attributes          |
+| ShapeSelectiveElements            | Blocks / Items                | Behavior properties / Attributes          |
+| ShapeIgnoreElementsCombine        | Blocks / Items                | Behavior properties / Attributes          |
+| ShapeSelectiveElementsCombine     | Blocks / Items                | Behavior properties / Attributes          |
+| Textures                          | Blocks / Items                | Behavior properties / Attributes          |
+| TexturesInventory                 | Blocks                        | Behavior properties                       |
+| Name                              | Blocks / Items                | Behavior properties / Attributes          |
+| Description                       | Blocks / Items                | Behavior properties / Attributes          |
+| ContainedName                     | Blocks / Items                | Behavior properties / Attributes          |
+| ContainedDescription              | Blocks / Items                | Behavior properties / Attributes          |
+| LightHsv                          | Blocks / Items                | Behavior properties / Attributes          |
+| StorageFlags                      | Blocks / Items                | Behavior properties / Attributes          |
+| Durability                        | Blocks / Items                | Behavior properties / Attributes          |
+| AttackPower                       | Blocks / Items                | Behavior properties / Attributes          |
+| AttackRange                       | Blocks / Items                | Behavior properties / Attributes          |
+| MiningSpeed                       | Blocks / Items                | Behavior properties / Attributes          |
+| DamagedBy                         | Blocks / Items                | Behavior properties / Attributes          |
+| Tool                              | Blocks / Items                | Behavior properties / Attributes          |
+| ToolTier                          | Blocks / Items                | Behavior properties / Attributes          |
+| CombustibleProps                  | Blocks / Items                | Behavior properties / Attributes          |
+| NutritionProps                    | Blocks / Items                | Behavior properties / Attributes          |
+| GrindingProps                     | Blocks / Items                | Behavior properties / Attributes          |
+| CrushingProps                     | Blocks / Items                | Behavior properties / Attributes          |
+| TransitionableProps               | Blocks / Items                | Behavior properties / Attributes          |
+| JuiceableProperties               | Blocks / Items                | Behavior properties / Attributes          |
+| DistillationProps                 | Blocks / Items                | Behavior properties / Attributes          |
+| HeldLeftReadyAnimation            | Blocks / Items                | Behavior properties / Attributes          |
+| HeldLeftTpIdleAnimation           | Blocks / Items                | Behavior properties / Attributes          |
+| HeldRightReadyAnimation           | Blocks / Items                | Behavior properties / Attributes          |
+| HeldRightTpIdleAnimation          | Blocks / Items                | Behavior properties / Attributes          |
+| HeldTpHitAnimation                | Blocks / Items                | Behavior properties / Attributes          |
+| HeldTpUseAnimation                | Blocks / Items                | Behavior properties / Attributes          |
+| AttachableToEntity                | Blocks / Items                | Behavior properties / Attributes          |
+| Drops                             | Blocks                        | Behavior properties                       |
+| RequiredMiningTier                | Blocks                        | Behavior properties                       |
+| BlockMaterial                     | Blocks                        | Behavior properties                       |
+| LiquidBarrierOnSides              | Blocks                        | Behavior properties                       |
+| CollisionBoxes                    | Blocks                        | Behavior properties                       |
+| SelectionBoxes                    | Blocks                        | Behavior properties                       |
+| CollisionSelectionBoxes           | Blocks                        | Behavior properties                       |
+| Handbook                          | Blocks / Items                | Behavior properties / Attributes          |
+
 
 <!--<details><summary>PROPERTY_NAME</summary>
 
 PLACEHOLDER_DESC
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```json
@@ -35,14 +76,6 @@ Example:
 
 Item / block tags that are used in recipes etc.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Can be used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "tags": {
@@ -54,14 +87,6 @@ Example:
 <details><summary>Shape</summary>
 
 Model of the item / block (placed).
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CompositeShape.html)
 
@@ -77,13 +102,6 @@ Example:
 
 Model of the held block (when in hand, dropped or in gui slot)
 
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CompositeShape.html)
 
 Example:
@@ -98,15 +116,7 @@ Example:
 
 If set will not tesselate elements with given name in the item/block model.
 
->Gets combined with `Shape.IgnoreElements`
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
+> Gets combined with `Shape.IgnoreElements`!
 
 Example:
 ```json
@@ -120,16 +130,7 @@ Example:
 
 If set will only tesselate elements with given name in the item/block model.
 
-> [!Note]
-> Gets combined with `Shape.SelectiveElements`
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
+> Gets combined with `Shape.SelectiveElements`!
 
 Example:
 ```json
@@ -143,16 +144,7 @@ Example:
 
 If set will not tesselate elements with given name in the item/block model.
 
-> [!Note]
-> Combines values of all matched keys
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
+> Combines values of all matched keys!
 
 Example:
 ```json
@@ -166,16 +158,7 @@ Example:
 
 If set will only tesselate elements with given name in the item/block model.
 
-> [!Note]
-> Combines values of all matched keys
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
+> Combines values of all matched keys!
 
 Example:
 ```json
@@ -188,14 +171,6 @@ Example:
 <details><summary>Textures</summary>
 
 Textures of the item / block.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Client.CompositeTexture.html)
 
@@ -225,16 +200,6 @@ Example:
 
 Textures of the held block (when in hand, dropped or in gui slot)
 
-> [!Note]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Client.CompositeTexture.html)
 
 Example:
@@ -263,14 +228,6 @@ Example:
 
 Name of the item / block.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```jsonc
 "name": {
@@ -282,14 +239,6 @@ Example:
 <details><summary>Description</summary>
 
 Description of the item / block.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```jsonc
@@ -303,14 +252,6 @@ Example:
 
 Name of the collectible when stored in container like ground storage etc.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```jsonc
 "containedName": {
@@ -323,14 +264,6 @@ Example:
 
 Description of the collectible when stored in container like ground storage etc.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```jsonc
 "containedDescription": {
@@ -342,14 +275,6 @@ Example:
 <details><summary>LightHsv</summary>
 
 For light emitting collectibles: hue, saturation and brightness value.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](http://tyron.at/vs/vslightwheel.html)
 
@@ -365,14 +290,6 @@ Example:
 
 Determines in which kind of bags the item can be stored in.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumItemStorageFlags.html)
 
 Example:
@@ -387,14 +304,6 @@ Example:
 
 How many uses does this collectible has when being used. Item disappears at durability 0.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "durability": {
@@ -406,14 +315,6 @@ Example:
 <details><summary>AttackPower</summary>
 
 How much damage this collectible deals when used as a weapon.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```json
@@ -427,14 +328,6 @@ Example:
 
 Until how for away can you attack entities using this collectible.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "attackRange": {
@@ -446,14 +339,6 @@ Example:
 <details><summary>MiningSpeed</summary>
 
 Modifies how fast the player can break a block when holding this item.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumBlockMaterial.html)
 
@@ -477,14 +362,6 @@ Example:
 
 From which damage sources does the item takes durability damage.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumItemDamageSource.html)
 
 Example:
@@ -498,14 +375,6 @@ Example:
 <details><summary>Tool</summary>
 
 If set, this item will be classified as given tool
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumTool.html)
 
@@ -521,14 +390,6 @@ Example:
 
 What block tier this tool can mine when held in hands
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "toolTier": {
@@ -540,14 +401,6 @@ Example:
 <details><summary>CombustibleProps</summary>
 
 Information about the burnable states.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CombustibleProperties.html)
 
@@ -571,14 +424,6 @@ Example:
 
 Information about the nutrition states.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.FoodNutritionProperties.html)
 
 Example:
@@ -600,14 +445,6 @@ Example:
 
 If set, the collectible can be ground into something else.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.GrindingProperties.html)
 
 Example:
@@ -625,14 +462,6 @@ Example:
 <details><summary>CrushingProps</summary>
 
 If set, the collectible can be crushed into something else.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.CrushingProperties.html)
 
@@ -654,14 +483,6 @@ Example:
 <details><summary>TransitionableProps</summary>
 
 Information about the transitionable states.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.TransitionableProperties.html)
 
@@ -700,14 +521,6 @@ Example:
 
 If set, the collectible can be juiced / pressed into something else in a fruitpress.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "juiceableProperties": {
@@ -728,14 +541,6 @@ Example:
 
 If set, the collectible can be distilled into something else in a boiler and condenser.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "distillationProps": {
@@ -752,14 +557,6 @@ Example:
 </details>
 <details><summary>HeldLeftReadyAnimation</summary>
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "heldLeftReadyAnimation": {
@@ -772,14 +569,6 @@ Example:
 
 The animation to play in 3rd person mod when holding this collectible in the left hand.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "heldLeftTpIdleAnimation": {
@@ -789,14 +578,6 @@ Example:
 ```
 </details>
 <details><summary>HeldRightReadyAnimation</summary>
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```json
@@ -810,14 +591,6 @@ Example:
 
 The animation to play in 3rd person mod when holding this collectible in the right hand.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "heldRightTpIdleAnimation": {
@@ -829,14 +602,6 @@ Example:
 <details><summary>HeldTpHitAnimation</summary>
 
 The animation to play in 3rd person mod when hitting with this collectible.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Example:
 ```json
@@ -850,14 +615,6 @@ Example:
 
 The animation to play in 3rd person mod when using this collectible.
 
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
-
 Example:
 ```json
 "heldTpUseAnimation": {
@@ -867,14 +624,6 @@ Example:
 ```
 </details>
 <details><summary>AttachableToEntity</summary>
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Items
-- Blocks
 
 Properties that can be used in this property:
 - `attachedShape`
@@ -924,16 +673,6 @@ Example:
 
 The items that should drop from breaking this block.
 
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.BlockDropItemStack.html)
 
 Example:
@@ -952,16 +691,6 @@ Example:
 
 The mining tier required to break this block.
 
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-
 Example:
 ```json
 "requiredMiningTier": {
@@ -973,16 +702,6 @@ Example:
 <details><summary>BlockMaterial</summary>
 
 A way to categorize blocks. Used for getting the mining speed for each tool type, amongst other things.
-
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
 
 [Value example / Available values](https://apidocs.vintagestory.at/api/Vintagestory.API.Common.EnumBlockMaterial.html)
 
@@ -998,16 +717,6 @@ Example:
 
 Set a decimal between 0.0 and 1.0 to determine if this block is solid enough to block liquid flow on that side - how high the barrier is.
 
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-
 Example:
 ```json
 "liquidBarrierOnSides": {
@@ -1019,16 +728,6 @@ Example:
 <details><summary>CollisionBoxes</summary>
 
 Used to define custom block collisions.
-
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
 
 Example:
 ```json
@@ -1052,16 +751,6 @@ Example:
 
 Used to define custom block hitbox.
 
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-
 Example:
 ```json
 "selectionBoxes": {
@@ -1078,17 +767,7 @@ Example:
 </details>
 <details><summary>CollisionSelectionBoxes</summary>
 
-Used to overwrite both collisionBoxes and selectionBoxes.
-
-> [!Warning]
-> This property can only be used for blocks!
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
+Used to overwrite both collisionBoxes and selectionBoxes for blocks.
 
 Example:
 ```json
@@ -1107,14 +786,6 @@ Example:
 <details><summary>Handbook</summary>
 
 Allows to override how item/block behaves in handbook.
-
-Used in:
-- Behavior properties
-- Attributes
-
-Used for:
-- Blocks
-- Items
 
 Properties that can be used in this property:
 - `pageCode` (for custom pages and/or redirecting "open handbook" event to other stacks)

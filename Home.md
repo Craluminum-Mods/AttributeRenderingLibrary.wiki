@@ -15,16 +15,18 @@
 * [Attribute-based block](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-support-for-modded-blocks-using-behavior) (using behavior) - **Recommended**
 
 ## Examples
-* [Attribute-based custom transforms](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)
+### Storage
 * [Attribute‐based backpack](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBag-behavior)
-* [Attribute‐based ground stored processable](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior)
-* [Attribute‐based food tags](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
 * [Attribute‐based displayable properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)
-* [Attribute‐based healing item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)
+### Crafting
+* [Grid recipe](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe) example
+* [Attribute‐based ground stored processable](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior)
 * [Attribute‐based smithing ingredient](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior)
-* [Adding attribute-based items to the creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)
-* [CreativeInventoryStacks](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks) example
-* [GridRecipe](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-GridRecipe) example
+### Other examples
+* [Adding attribute-based items to creative inventory](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Example-CreativeInventoryStacks)
+* [Attribute-based custom transforms](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)
+* [Attribute‐based food tags](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)
+* [Attribute‐based healing item](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)
 
 ## NuGet
 

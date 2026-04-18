@@ -3,31 +3,22 @@
 
 Here are listed all classes and behaviors that are implemented in the library. 
 
-Items can use `Collectible Behavior` and `Item` class.
-
-Blocks can use `Collectible Behavior` (with a few exceptions), `Block Behavior` and `Block Entity Behavior`.
-
-## Collectible Behavior
-- `AttributeRenderingLibrary.ShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
-- `AttributeRenderingLibrary.WearableAttachment` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
-- `AttributeRenderingLibrary.Wearable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties))
-- `AttributeRenderingLibrary.CustomTransform` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior))
-- `AttributeRenderingLibrary.HeldBag` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBag-behavior))
-- `AttributeRenderingLibrary.DisplayableProps` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior))
-- `AttributeRenderingLibrary.FoodTags` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior))
-- `AttributeRenderingLibrary.HealingItem` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior))
-- `AttributeRenderingLibrary.GroundStoredProcessable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior))
-- `AttributeRenderingLibrary.AnvilWorkable` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior))
-- `AttributeRenderingLibrary.GenerateCreativeStacks` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior))
-
-## Item
-- `AttributeRenderingLibrary.ItemShapeTexturesFromAttributes` ([attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
-
-## Block Behavior
-- `AttributeRenderingLibrary.BlockShapeTexturesFromAttributes` ([properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties))
-- `AttributeRenderingLibrary.HorizontalOrientable` ([properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior))
-- `AttributeRenderingLibrary.HorizontalAttachable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable))
-- `AttributeRenderingLibrary.NWOrientable` ([properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable))
-
-## Block Entity Behavior
-- `AttributeRenderingLibrary.ShapeTexturesFromAttributes` (no properties)
+| Name																	| Type						| Properties																														| Used for			|
+| ---------------------------------------------------------------------	| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | -----------------	|
+|AttributeRenderingLibrary.ShapeTexturesFromAttributes		|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Items			|
+|AttributeRenderingLibrary.WearableAttachment				|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			|Items			|
+|AttributeRenderingLibrary.Wearable							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			|Items			|
+|AttributeRenderingLibrary.CustomTransform					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)		|Items / Blocks	|
+|AttributeRenderingLibrary.HeldBag							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBag-behavior)				|Items / Blocks	|
+|AttributeRenderingLibrary.DisplayableProps					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)		|Items / Blocks	|
+|AttributeRenderingLibrary.FoodTags							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)				|Items / Blocks	|
+|AttributeRenderingLibrary.HealingItem						|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)			|Items / Blocks	|
+|AttributeRenderingLibrary.GroundStoredProcessable			|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior)|Items / Blocks	|
+|AttributeRenderingLibrary.AnvilWorkable					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior)			|Items / Blocks	|
+|AttributeRenderingLibrary.GenerateCreativeStacks			|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)	|Items / Blocks	|
+|AttributeRenderingLibrary.ItemShapeTexturesFromAttributes	|Item				|[attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Items			|
+|AttributeRenderingLibrary.BlockShapeTexturesFromAttributes	|BlockBehavior		|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Blocks			|
+|AttributeRenderingLibrary.HorizontalOrientable				|BlockBehavior		|[properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior)										|Blocks			|
+|AttributeRenderingLibrary.HorizontalAttachable				|BlockBehavior		|[properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable)									|Blocks			|
+|AttributeRenderingLibrary.NWOrientable						|BlockBehavior		|[properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable)											|Blocks			|
+|AttributeRenderingLibrary.ShapeTexturesFromAttributes		|BlockEntityBehavior|no properties																											|Blocks			|

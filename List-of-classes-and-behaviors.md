@@ -3,15 +3,30 @@
 
 Here are listed all classes and behaviors that are implemented in the library.
 
-CollectibleBehavior / BlockBehavior
-  ~ Added to "behaviors" in JSON
-
-Item
-  ~ Used as "class" in JSON
-
-BlockEntityBehavior
-  ~ Added to "entityBehaviors" in JSON
-
+<table>
+  <tbody>
+    <tr>
+      <th>Term</th>
+      <th>Definition</th>
+    </tr>
+    <tr>
+        <td>Item</td>
+        <td>Used as "class" in JSON</td>
+    </tr>
+    <tr>
+        <td>CollectibleBehavior</td>
+        <td>Added to "behaviors" in JSON</td>
+    </tr>
+    <tr>
+        <td>BlockBehavior</td>
+        <td>Added to "behaviors" in JSON</td>
+    </tr>
+    <tr>
+        <td>BlockEntityBehavior</td>
+        <td>Added to "entityBehaviors" in JSON</td>
+    </tr>
+  </tbody>
+</table>
 
 | Name																	| Type						| Properties																														| Used for			|
 | ---------------------------------------------------------------------	| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | -----------------	|

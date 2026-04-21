@@ -77,7 +77,6 @@ Example:
 
 Item / block tags that are used in recipes etc.
 
-> [!Warning]
 > If not set or nothing matched, then `TagsCombine` is used.
 
 Example:
@@ -651,7 +650,6 @@ Properties that can be used in this property:
 - `disableElements`
 - `keepElements`
 
-> [!Note] 
 > - Only properties inside this property can be used for pattern matching
 > - Can only be used as `STFA_attachableToEntity`, because `attachableToEntity` is already used by the base game
 > - `texturePrefixCode` is already properly handled in the code and will be ignored if used here
@@ -811,7 +809,6 @@ Properties that can be used in this property:
 - `codeForGrouping` (similar functionality to base game `handbook: groupBy`)
 - `wildcardForGrouping` (similar functionality to base game `handbook: groupBy`)
 
-> [!Note]
 > - Only properties inside this property can be used for pattern matching
 > - Can only be used as `STFA_handbook`, because `handbook` is already used by the base game
 

@@ -28,9 +28,11 @@
 
 ## NuGet
 
+> If you are JSON modder, skip this
+
 [CraluminumMods.VintageStory.AttributeRenderingLibrary](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary)
 
-To reference the library in your code mod, add the following to your `.csproj` file:
+To reference the library in the code mod, add the following to your `.csproj` file:
 ```xml
 <ItemGroup>
     <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.9" PrivateAssets="all" />

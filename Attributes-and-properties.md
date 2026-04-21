@@ -14,6 +14,7 @@ If you need to set any attribute like in normal `"attributes"`, but want to do i
 | Property                          | Used for                      | Used in                                   |
 | --------------------------------- | ----------------------------- | ----------------------------------------- |
 | Tags                              | Blocks / Items                | Behavior properties / Attributes          |
+| TagsCombine                       | Blocks / Items                | Behavior properties / Attributes          |
 | Shape                             | Blocks / Items                | Behavior properties / Attributes          |
 | ShapeInventory                    | Blocks                        | Behavior properties                       |
 | ShapeIgnoreElements               | Blocks / Items                | Behavior properties / Attributes          |
@@ -76,11 +77,29 @@ Example:
 
 Item / block tags that are used in recipes etc.
 
+> [!Warning]
+> If not set or nothing matched, then `TagsCombine` is used.
+
 Example:
 ```json
 "tags": {
     "key-value": [ "tag1", "tag2", "tag3" ],
     "key2-value2": [ "tag1", "tag2" ] 
+}
+```
+</details>
+<details><summary>TagsCombine</summary>
+
+Item / block tags that are used in recipes etc.
+
+> Combines values of all matched keys!
+
+Example:
+```json
+"tags": {
+    "key-value": [ "tag1" ],
+    "key2-value2": [ "tag2" ], 
+    "@key3-(value3|value4)": [ "tag3", "tag4" ], 
 }
 ```
 </details>

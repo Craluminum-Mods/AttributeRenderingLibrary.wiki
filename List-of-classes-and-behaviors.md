@@ -1,24 +1,34 @@
 > [!Note]
-> Documentation is up-to-date for library version 3.0.0-pre.9
+> Documentation is up-to-date for library version 3.0.0-pre.12
 
-Here are listed all classes and behaviors that are implemented in the library. 
+Here are listed all classes and behaviors that are implemented in the library.
+
+CollectibleBehavior / BlockBehavior
+  ~ Added to "behaviors" in JSON
+
+Item
+  ~ Used as "class" in JSON
+
+BlockEntityBehavior
+  ~ Added to "entityBehaviors" in JSON
+
 
 | Name																	| Type						| Properties																														| Used for			|
 | ---------------------------------------------------------------------	| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | -----------------	|
-|AttributeRenderingLibrary.ShapeTexturesFromAttributes		|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Items			|
-|AttributeRenderingLibrary.WearableAttachment				|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			|Items			|
-|AttributeRenderingLibrary.Wearable							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			|Items			|
-|AttributeRenderingLibrary.CustomTransform					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)		|Items / Blocks	|
-|AttributeRenderingLibrary.HeldBag							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBag-behavior)				|Items / Blocks	|
-|AttributeRenderingLibrary.DisplayableProps					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)		|Items / Blocks	|
-|AttributeRenderingLibrary.FoodTags							|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)				|Items / Blocks	|
-|AttributeRenderingLibrary.HealingItem						|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)			|Items / Blocks	|
-|AttributeRenderingLibrary.GroundStoredProcessable			|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior)|Items / Blocks	|
-|AttributeRenderingLibrary.AnvilWorkable					|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior)			|Items / Blocks	|
-|AttributeRenderingLibrary.GenerateCreativeStacks			|CollectibleBehavior|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)	|Items / Blocks	|
-|AttributeRenderingLibrary.ItemShapeTexturesFromAttributes	|Item				|[attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Items			|
-|AttributeRenderingLibrary.BlockShapeTexturesFromAttributes	|BlockBehavior		|[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				|Blocks			|
-|AttributeRenderingLibrary.HorizontalOrientable				|BlockBehavior		|[properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior)										|Blocks			|
-|AttributeRenderingLibrary.HorizontalAttachable				|BlockBehavior		|[properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable)									|Blocks			|
-|AttributeRenderingLibrary.NWOrientable						|BlockBehavior		|[properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable)											|Blocks			|
-|AttributeRenderingLibrary.ShapeTexturesFromAttributes		|BlockEntityBehavior|no properties																											|Blocks			|
+|AttributeRenderingLibrary.ShapeTexturesFromAttributes		            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				            |Items			    |
+|AttributeRenderingLibrary.WearableAttachment				            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			            |Items			    |
+|AttributeRenderingLibrary.Wearable							            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Wearable-behavior-properties)			            |Items			    |
+|AttributeRenderingLibrary.CustomTransform					            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-CustomTransform-behavior)		            |Items / Blocks	    |
+|AttributeRenderingLibrary.HeldBag							            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HeldBag-behavior)				            |Items / Blocks	    |
+|AttributeRenderingLibrary.DisplayableProps					            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-DisplayableProps-behavior)		            |Items / Blocks	    |
+|AttributeRenderingLibrary.FoodTags							            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-FoodTags-behavior)				            |Items / Blocks	    |
+|AttributeRenderingLibrary.HealingItem						            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-HealingItem-behavior)			            |Items / Blocks	    |
+|AttributeRenderingLibrary.GroundStoredProcessable			            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GroundStoredProcessable-behavior)            |Items / Blocks	    |
+|AttributeRenderingLibrary.AnvilWorkable					            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-AnvilWorkable-behavior)			            |Items / Blocks	    |
+|AttributeRenderingLibrary.GenerateCreativeStacks			            |CollectibleBehavior        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Adding-GenerateCreativeStacks-behavior)	            |Items / Blocks	    |
+|AttributeRenderingLibrary.ItemShapeTexturesFromAttributes	            |Item				        |[attributes](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				            |Items			    |
+|AttributeRenderingLibrary.BlockShapeTexturesFromAttributes	            |BlockBehavior		        |[properties](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attributes-and-properties)				            |Blocks			    |
+|AttributeRenderingLibrary.HorizontalOrientable				            |BlockBehavior		        |[properties](https://wiki.vintagestory.at/Modding:HorizontalOrientable_behavior)										            |Blocks			    |
+|AttributeRenderingLibrary.HorizontalAttachable				            |BlockBehavior		        |[properties](https://wiki.vintagestory.at/Json_block_behaviors_horizontalattachable)									            |Blocks			    |
+|AttributeRenderingLibrary.NWOrientable						            |BlockBehavior		        |[properties](https://wiki.vintagestory.at/Json_block_behaviors_NWOrientable)											            |Blocks			    |
+|AttributeRenderingLibrary.ShapeTexturesFromAttributes		            |BlockEntityBehavior        |no properties																											            |Blocks			    |

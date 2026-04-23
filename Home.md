@@ -3,7 +3,7 @@
 Welcome to the **Attribute Rendering Library** documentation. This library provides a standardized way to efficiently handle large amounts of item/block variants in Vintage Story.
 
 > [!Note]
-> Documentation is up-to-date for library version **3.0.0-pre.12**
+> Documentation is up-to-date for library version **3.1.0**
 
 ## 🚀 Getting Started
 If you are new to the library, please read the following page in order to understand how library works:
@@ -40,12 +40,12 @@ Common templates for adding support to your mod:
 
 To use this library in your code mod, add the [NuGet package](https://www.nuget.org/packages/CraluminumMods.VintageStory.AttributeRenderingLibrary):
 ```
-dotnet add package CraluminumMods.VintageStory.AttributeRenderingLibrary --version 3.0.0-pre.12
+dotnet add package CraluminumMods.VintageStory.AttributeRenderingLibrary --version 3.1.0
 ```
 
 **Or manually edit your .csproj:**
 ```xml
 <ItemGroup>
-    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.0.0-pre.12" PrivateAssets="all" />
+    <PackageReference Include="CraluminumMods.VintageStory.AttributeRenderingLibrary" Version="3.1.0" PrivateAssets="all" />
 </ItemGroup>
 ```
